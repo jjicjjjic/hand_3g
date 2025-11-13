@@ -1,0 +1,1 @@
+/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/delto_utility/gripper_publisher.py

@@ -1,0 +1,122 @@
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Found rclcpp: 16.0.14 (/opt/ros/humble/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+-- Found FastRTPS: /opt/ros/humble/include  
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Looking for pthread.h
+-- Looking for pthread.h - found
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Found rclcpp_components: 16.0.14 (/opt/ros/humble/share/rclcpp_components/cmake)
+-- Found rclcpp_action: 16.0.14 (/opt/ros/humble/share/rclcpp_action/cmake)
+-- Found rclpy: 3.3.17 (/opt/ros/humble/share/rclpy/cmake)
+-- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+-- Found trajectory_msgs: 4.9.0 (/opt/ros/humble/share/trajectory_msgs/cmake)
+-- Found control_msgs: 4.8.0 (/opt/ros/humble/share/control_msgs/cmake)
+-- Found pluginlib: 5.1.0 (/opt/ros/humble/share/pluginlib/cmake)
+-- Found hardware_interface: 2.51.0 (/opt/ros/humble/share/hardware_interface/cmake)
+-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+-- Added test 'cppcheck' to perform static code analysis on C / C++ code
+-- Configured cppcheck include dirs: /home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/include;/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/include/delto_3f_driver;/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src
+-- Configured cppcheck exclude dirs and/or files: 
+-- Added test 'flake8' to check Python code syntax and style conventions
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+-- Added test 'uncrustify' to check C / C++ code style
+-- Configured uncrustify additional arguments: 
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/nrel/hand_3g_ws/build/delto_3f_driver
+[ 14%] [32mBuilding CXX object CMakeFiles/delto_tcp.dir/src/delto_external_TCP.cpp.o[0m
+[ 14%] Built target ament_cmake_python_symlink_delto_3f_driver
+running egg_info
+creating delto_3f_driver.egg-info
+writing delto_3f_driver.egg-info/PKG-INFO
+writing dependency_links to delto_3f_driver.egg-info/dependency_links.txt
+writing top-level names to delto_3f_driver.egg-info/top_level.txt
+writing manifest file 'delto_3f_driver.egg-info/SOURCES.txt'
+reading manifest file 'delto_3f_driver.egg-info/SOURCES.txt'
+writing manifest file 'delto_3f_driver.egg-info/SOURCES.txt'
+[ 14%] Built target ament_cmake_python_build_delto_3f_driver_egg
+[ 28%] [32m[1mLinking CXX shared library libdelto_tcp.so[0m
+[ 28%] Built target delto_tcp
+[ 57%] [32mBuilding CXX object CMakeFiles/delto_3f_driver.dir/src/system_interface.cpp.o[0m
+[ 57%] [32mBuilding CXX object CMakeFiles/delto_3f_driver.dir/src/delto_3f_external_driver.cpp.o[0m
+[ 71%] [32m[1mLinking CXX shared library libdelto_3f_driver.so[0m
+[ 71%] Built target delto_3f_driver
+[ 85%] [32mBuilding CXX object CMakeFiles/delto_3f_external_driver_node.dir/src/delto_3f_external_driver.cpp.o[0m
+[100%] [32m[1mLinking CXX executable delto_3f_external_driver_node[0m
+[100%] Built target delto_3f_external_driver_node
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/lib/libdelto_3f_driver.so
+-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/lib/libdelto_tcp.so
+-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/lib/delto_3f_driver/delto_3f_external_driver_node
+-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/include//delto_3f_external_driver.hpp
+-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/include//delto_external_TCP.hpp
+-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/include//system_interface.hpp
+-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver//launch/delto_3f_bringup.launch.py
+-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver//launch/delto_3f_ros2_control.launch.py
+-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver//controller/delto_3f_controller.yaml
+-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver//urdf/delto_3f_driver.urdf
+-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver//urdf/delto_3f_driver.xacro
+-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver//cfg/delto_3f_driver.yaml
+-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/lib//delto_utility/__init__.py
+-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/lib//delto_utility/delto_3f_enum.py
+-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/lib//delto_utility/delto_external_TCP.py
+-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/lib//delto_utility/delto_modbus_TCP.py
+-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/lib//delto_utility/gripper_publisher.py
+-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/lib/delto_3f_driver//delto_3f_driver.py
+-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver/environment/pythonpath.sh
+-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver/environment/pythonpath.dsv
+-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/local/lib/python3.10/dist-packages/delto_3f_driver-0.0.1-py3.10.egg-info/PKG-INFO
+-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/local/lib/python3.10/dist-packages/delto_3f_driver-0.0.1-py3.10.egg-info/SOURCES.txt
+-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/local/lib/python3.10/dist-packages/delto_3f_driver-0.0.1-py3.10.egg-info/dependency_links.txt
+-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/local/lib/python3.10/dist-packages/delto_3f_driver-0.0.1-py3.10.egg-info/top_level.txt
+-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/local/lib/python3.10/dist-packages/delto_3f_driver/__init__.py
+-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/local/lib/python3.10/dist-packages/delto_3f_driver/delto_3f_driver.py
+-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/local/lib/python3.10/dist-packages/delto_3f_driver/requirements.txt
+-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver//delto_3f_driver.xml
+-- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver/delto_3f_driver.xml
+-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/ament_index/resource_index/package_run_dependencies/delto_3f_driver
+-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/ament_index/resource_index/parent_prefix_path/delto_3f_driver
+-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver/environment/ament_prefix_path.sh
+-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver/environment/ament_prefix_path.dsv
+-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver/environment/path.sh
+-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver/environment/path.dsv
+-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver/local_setup.bash
+-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver/local_setup.sh
+-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver/local_setup.zsh
+-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver/local_setup.dsv
+-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver/package.dsv
+-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/ament_index/resource_index/packages/delto_3f_driver
+-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/ament_index/resource_index/hardware_interface__pluginlib__plugin/delto_3f_driver
+-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver/cmake/delto_3f_driverConfig.cmake
+-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver/cmake/delto_3f_driverConfig-version.cmake
+-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver/package.xml
+Listing '/home/nrel/hand_3g_ws/install/delto_3f_driver/local/lib/python3.10/dist-packages/delto_3f_driver'...
+Compiling '/home/nrel/hand_3g_ws/install/delto_3f_driver/local/lib/python3.10/dist-packages/delto_3f_driver/__init__.py'...
+Compiling '/home/nrel/hand_3g_ws/install/delto_3f_driver/local/lib/python3.10/dist-packages/delto_3f_driver/delto_3f_driver.py'...

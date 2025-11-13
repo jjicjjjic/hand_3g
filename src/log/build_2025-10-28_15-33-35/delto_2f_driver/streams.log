@@ -1,0 +1,33 @@
+[0.188s] Invoking command in '/home/nrel/hand_3g_ws/src/build/delto_2f_driver': CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake /home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_2f_driver -DCMAKE_INSTALL_PREFIX=/home/nrel/hand_3g_ws/src/install/delto_2f_driver
+[0.295s] -- The C compiler identification is GNU 11.4.0
+[0.351s] -- The CXX compiler identification is GNU 11.4.0
+[0.360s] -- Detecting C compiler ABI info
+[0.424s] -- Detecting C compiler ABI info - done
+[0.430s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.431s] -- Detecting C compile features
+[0.431s] -- Detecting C compile features - done
+[0.435s] -- Detecting CXX compiler ABI info
+[0.505s] -- Detecting CXX compiler ABI info - done
+[0.512s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.512s] -- Detecting CXX compile features
+[0.512s] -- Detecting CXX compile features - done
+[0.528s] [31mCMake Error at CMakeLists.txt:15 (find_package):
+[0.528s]   By not providing "Findament_cmake.cmake" in CMAKE_MODULE_PATH this project
+[0.528s]   has asked CMake to find a package configuration file provided by
+[0.528s]   "ament_cmake", but CMake did not find one.
+[0.528s] 
+[0.528s]   Could not find a package configuration file provided by "ament_cmake" with
+[0.529s]   any of the following names:
+[0.529s] 
+[0.529s]     ament_cmakeConfig.cmake
+[0.529s]     ament_cmake-config.cmake
+[0.529s] 
+[0.529s]   Add the installation prefix of "ament_cmake" to CMAKE_PREFIX_PATH or set
+[0.529s]   "ament_cmake_DIR" to a directory containing one of the above files.  If
+[0.529s]   "ament_cmake" provides a separate development package or SDK, be sure it
+[0.529s]   has been installed.
+[0.529s] 
+[0.529s] [0m
+[0.530s] -- Configuring incomplete, errors occurred!
+[0.530s] See also "/home/nrel/hand_3g_ws/src/build/delto_2f_driver/CMakeFiles/CMakeOutput.log".
+[0.531s] Invoked command in '/home/nrel/hand_3g_ws/src/build/delto_2f_driver' returned '1': CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake /home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_2f_driver -DCMAKE_INSTALL_PREFIX=/home/nrel/hand_3g_ws/src/install/delto_2f_driver

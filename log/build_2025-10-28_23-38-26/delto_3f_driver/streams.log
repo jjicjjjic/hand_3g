@@ -1,0 +1,101 @@
+[0.271s] Invoking command in '/home/nrel/hand_3g_ws/build/delto_3f_driver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/nrel/hand_3g_ws/install/delto_description:/home/nrel/hand_3g_ws/src/install/delto_description:/opt/ros/humble /usr/bin/cmake --build /home/nrel/hand_3g_ws/build/delto_3f_driver -- -j6 -l6
+[0.337s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.460s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.476s] -- Found rclcpp: 16.0.14 (/opt/ros/humble/share/rclcpp/cmake)
+[0.522s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.525s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.534s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.547s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.563s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.606s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.609s] -- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.720s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.784s] -- Found rclcpp_components: 16.0.14 (/opt/ros/humble/share/rclcpp_components/cmake)
+[0.810s] -- Found rclcpp_action: 16.0.14 (/opt/ros/humble/share/rclcpp_action/cmake)
+[0.848s] -- Found rclpy: 3.3.17 (/opt/ros/humble/share/rclpy/cmake)
+[0.848s] -- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[0.884s] -- Found trajectory_msgs: 4.9.0 (/opt/ros/humble/share/trajectory_msgs/cmake)
+[0.903s] -- Found control_msgs: 4.8.0 (/opt/ros/humble/share/control_msgs/cmake)
+[0.932s] -- Found pluginlib: 5.1.0 (/opt/ros/humble/share/pluginlib/cmake)
+[0.947s] -- Found hardware_interface: 2.51.0 (/opt/ros/humble/share/hardware_interface/cmake)
+[1.044s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.118s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.119s] -- Configured cppcheck include dirs: /home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/include;/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/include/delto_3f_driver;/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src
+[1.119s] -- Configured cppcheck exclude dirs and/or files: 
+[1.119s] -- Added test 'flake8' to check Python code syntax and style conventions
+[1.120s] -- Added test 'lint_cmake' to check CMake code style
+[1.121s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[1.123s] -- Added test 'uncrustify' to check C / C++ code style
+[1.123s] -- Configured uncrustify additional arguments: 
+[1.123s] -- Added test 'xmllint' to check XML markup files
+[1.125s] -- Configuring done
+[1.178s] -- Generating done
+[1.186s] -- Build files have been written to: /home/nrel/hand_3g_ws/build/delto_3f_driver
+[1.212s] [35m[1mConsolidate compiler generated dependencies of target delto_tcp[0m
+[1.227s] [  0%] Built target ament_cmake_python_symlink_delto_3f_driver
+[1.233s] [ 28%] Built target delto_tcp
+[1.246s] [35m[1mConsolidate compiler generated dependencies of target delto_3f_driver[0m
+[1.278s] [ 71%] Built target delto_3f_driver
+[1.290s] [35m[1mConsolidate compiler generated dependencies of target delto_3f_external_driver_node[0m
+[1.316s] [100%] Built target delto_3f_external_driver_node
+[1.470s] running egg_info
+[1.471s] writing delto_3f_driver.egg-info/PKG-INFO
+[1.471s] writing dependency_links to delto_3f_driver.egg-info/dependency_links.txt
+[1.471s] writing top-level names to delto_3f_driver.egg-info/top_level.txt
+[1.473s] reading manifest file 'delto_3f_driver.egg-info/SOURCES.txt'
+[1.473s] writing manifest file 'delto_3f_driver.egg-info/SOURCES.txt'
+[1.495s] [100%] Built target ament_cmake_python_build_delto_3f_driver_egg
+[1.506s] Invoked command in '/home/nrel/hand_3g_ws/build/delto_3f_driver' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/nrel/hand_3g_ws/install/delto_description:/home/nrel/hand_3g_ws/src/install/delto_description:/opt/ros/humble /usr/bin/cmake --build /home/nrel/hand_3g_ws/build/delto_3f_driver -- -j6 -l6
+[1.507s] Invoking command in '/home/nrel/hand_3g_ws/build/delto_3f_driver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/nrel/hand_3g_ws/install/delto_description:/home/nrel/hand_3g_ws/src/install/delto_description:/opt/ros/humble /usr/bin/cmake --install /home/nrel/hand_3g_ws/build/delto_3f_driver
+[1.513s] -- Install configuration: ""
+[1.514s] -- Execute custom install script
+[1.514s] -- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/lib/libdelto_3f_driver.so
+[1.514s] -- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/lib/libdelto_tcp.so
+[1.514s] -- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/lib/delto_3f_driver/delto_3f_external_driver_node
+[1.515s] -- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/include//delto_3f_external_driver.hpp
+[1.515s] -- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/include//delto_external_TCP.hpp
+[1.515s] -- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/include//system_interface.hpp
+[1.515s] -- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver//launch/delto_3f_bringup.launch.py
+[1.515s] -- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver//launch/delto_3f_ros2_control.launch.py
+[1.516s] -- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver//controller/delto_3f_controller.yaml
+[1.516s] -- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver//urdf/delto_3f_driver.urdf
+[1.516s] -- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver//urdf/delto_3f_driver.xacro
+[1.516s] -- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver//cfg/delto_3f_driver.yaml
+[1.516s] -- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/lib//delto_utility/__init__.py
+[1.516s] -- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/lib//delto_utility/delto_3f_enum.py
+[1.517s] -- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/lib//delto_utility/delto_external_TCP.py
+[1.517s] -- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/lib//delto_utility/delto_modbus_TCP.py
+[1.517s] -- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/lib//delto_utility/gripper_publisher.py
+[1.517s] -- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/lib/delto_3f_driver//delto_3f_driver.py
+[1.517s] -- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/lib/delto_3f_driver//example_kdh.py
+[1.525s] -- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver/environment/pythonpath.sh
+[1.525s] -- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver/environment/pythonpath.dsv
+[1.525s] -- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/local/lib/python3.10/dist-packages/delto_3f_driver-0.0.1-py3.10.egg-info/PKG-INFO
+[1.526s] -- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/local/lib/python3.10/dist-packages/delto_3f_driver-0.0.1-py3.10.egg-info/SOURCES.txt
+[1.526s] -- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/local/lib/python3.10/dist-packages/delto_3f_driver-0.0.1-py3.10.egg-info/dependency_links.txt
+[1.526s] -- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/local/lib/python3.10/dist-packages/delto_3f_driver-0.0.1-py3.10.egg-info/top_level.txt
+[1.526s] -- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/local/lib/python3.10/dist-packages/delto_3f_driver/__init__.py
+[1.526s] -- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/local/lib/python3.10/dist-packages/delto_3f_driver/delto_3f_driver.py
+[1.526s] -- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/local/lib/python3.10/dist-packages/delto_3f_driver/example_kdh.py
+[1.534s] -- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/local/lib/python3.10/dist-packages/delto_3f_driver/requirements.txt
+[1.535s] -- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver//delto_3f_driver.xml
+[1.535s] -- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver/delto_3f_driver.xml
+[1.535s] -- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/ament_index/resource_index/package_run_dependencies/delto_3f_driver
+[1.535s] -- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/ament_index/resource_index/parent_prefix_path/delto_3f_driver
+[1.535s] -- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver/environment/ament_prefix_path.sh
+[1.535s] -- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver/environment/ament_prefix_path.dsv
+[1.535s] -- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver/environment/path.sh
+[1.535s] -- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver/environment/path.dsv
+[1.536s] -- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver/local_setup.bash
+[1.536s] -- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver/local_setup.sh
+[1.536s] -- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver/local_setup.zsh
+[1.536s] -- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver/local_setup.dsv
+[1.536s] -- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver/package.dsv
+[1.544s] -- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/ament_index/resource_index/packages/delto_3f_driver
+[1.545s] -- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/ament_index/resource_index/hardware_interface__pluginlib__plugin/delto_3f_driver
+[1.545s] -- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver/cmake/delto_3f_driverConfig.cmake
+[1.545s] -- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver/cmake/delto_3f_driverConfig-version.cmake
+[1.545s] -- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver/package.xml
+[1.578s] Listing '/home/nrel/hand_3g_ws/install/delto_3f_driver/local/lib/python3.10/dist-packages/delto_3f_driver'...
+[1.578s] Compiling '/home/nrel/hand_3g_ws/install/delto_3f_driver/local/lib/python3.10/dist-packages/delto_3f_driver/example_kdh.py'...
+[1.584s] Invoked command in '/home/nrel/hand_3g_ws/build/delto_3f_driver' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/nrel/hand_3g_ws/install/delto_description:/home/nrel/hand_3g_ws/src/install/delto_description:/opt/ros/humble /usr/bin/cmake --install /home/nrel/hand_3g_ws/build/delto_3f_driver

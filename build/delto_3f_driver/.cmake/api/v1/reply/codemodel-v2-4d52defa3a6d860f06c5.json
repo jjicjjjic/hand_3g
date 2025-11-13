@@ -1,0 +1,115 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-2a427012b41ee37efbad.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "delto_3f_driver",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_delto_3f_driver_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_delto_3f_driver_egg-9731da44354f67c7c008.json",
+					"name" : "ament_cmake_python_build_delto_3f_driver_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_symlink_delto_3f_driver::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_symlink_delto_3f_driver-12be985e2fb4f8281c17.json",
+					"name" : "ament_cmake_python_symlink_delto_3f_driver",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "delto_3f_driver::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-delto_3f_driver-26d8ede324f5169d1dd3.json",
+					"name" : "delto_3f_driver",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "delto_3f_driver_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-delto_3f_driver_uninstall-e83d7a03789e929415ec.json",
+					"name" : "delto_3f_driver_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "delto_3f_external_driver_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-delto_3f_external_driver_node-975e8afa218984fc0fcd.json",
+					"name" : "delto_3f_external_driver_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "delto_tcp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-delto_tcp-a176646a0dfe7e6b8541.json",
+					"name" : "delto_tcp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-a24c4e24789d9badcbe2.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/nrel/hand_3g_ws/build/delto_3f_driver",
+		"source" : "/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

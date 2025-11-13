@@ -1,0 +1,751 @@
+[0.000000] (-) TimerEvent: {}
+[0.000151] (delto_2f_driver) JobQueued: {'identifier': 'delto_2f_driver', 'dependencies': OrderedDict()}
+[0.000192] (delto_3f_driver) JobQueued: {'identifier': 'delto_3f_driver', 'dependencies': OrderedDict()}
+[0.000212] (delto_description) JobQueued: {'identifier': 'delto_description', 'dependencies': OrderedDict()}
+[0.000228] (delto_3f_moveit) JobQueued: {'identifier': 'delto_3f_moveit', 'dependencies': OrderedDict([('delto_description', '/home/nrel/hand_3g_ws/install/delto_description')])}
+[0.000247] (delto_description) JobStarted: {'identifier': 'delto_description'}
+[0.006845] (delto_2f_driver) JobStarted: {'identifier': 'delto_2f_driver'}
+[0.010053] (delto_3f_driver) JobStarted: {'identifier': 'delto_3f_driver'}
+[0.099296] (-) TimerEvent: {}
+[0.199527] (-) TimerEvent: {}
+[0.252598] (delto_2f_driver) JobProgress: {'identifier': 'delto_2f_driver', 'progress': 'cmake'}
+[0.253017] (delto_2f_driver) Command: {'cmd': ['/usr/bin/cmake', '/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_2f_driver', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/nrel/hand_3g_ws/install/delto_2f_driver'], 'cwd': '/home/nrel/hand_3g_ws/build/delto_2f_driver', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'nrel'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/nrel'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/nrel/hand_3g_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '2177'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/nrel/hand_3g_ws/src/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'nrel'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'nrel'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/nrel/anaconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/NREL:@/tmp/.ICE-unix/2146,unix/NREL:/tmp/.ICE-unix/2146'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/5dde068b_5d4f_4ee3_b8ab_ac1cb412609e'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'ko_KR.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.V654D3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.439'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/nrel/hand_3g_ws/src/install/delto_description:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/nrel/anaconda3/bin/python'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/nrel/hand_3g_ws/build/delto_2f_driver'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/nrel/anaconda3/bin/conda'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/nrel/hand_3g_ws/src/install/delto_description/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/nrel/hand_3g_ws/src/install/delto_description:/opt/ros/humble')]), 'shell': False}
+[0.256084] (delto_3f_driver) JobProgress: {'identifier': 'delto_3f_driver', 'progress': 'cmake'}
+[0.256536] (delto_3f_driver) Command: {'cmd': ['/usr/bin/cmake', '/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/nrel/hand_3g_ws/install/delto_3f_driver'], 'cwd': '/home/nrel/hand_3g_ws/build/delto_3f_driver', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'nrel'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/nrel'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/nrel/hand_3g_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '2177'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/nrel/hand_3g_ws/src/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'nrel'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'nrel'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/nrel/anaconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/NREL:@/tmp/.ICE-unix/2146,unix/NREL:/tmp/.ICE-unix/2146'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/5dde068b_5d4f_4ee3_b8ab_ac1cb412609e'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'ko_KR.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.V654D3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.439'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/nrel/hand_3g_ws/src/install/delto_description:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/nrel/anaconda3/bin/python'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/nrel/hand_3g_ws/build/delto_3f_driver'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/nrel/anaconda3/bin/conda'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/nrel/hand_3g_ws/src/install/delto_description/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/nrel/hand_3g_ws/src/install/delto_description:/opt/ros/humble')]), 'shell': False}
+[0.299613] (-) TimerEvent: {}
+[0.303592] (delto_2f_driver) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.305329] (delto_3f_driver) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.365709] (delto_2f_driver) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.365916] (delto_3f_driver) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.372107] (delto_3f_driver) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.372252] (delto_2f_driver) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.399701] (-) TimerEvent: {}
+[0.436101] (delto_3f_driver) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.436302] (delto_2f_driver) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.442873] (delto_3f_driver) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.443010] (delto_2f_driver) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.443113] (delto_2f_driver) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.443169] (delto_3f_driver) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.443431] (delto_3f_driver) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.443543] (delto_2f_driver) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.446049] (delto_3f_driver) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.446167] (delto_2f_driver) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.499782] (-) TimerEvent: {}
+[0.521744] (delto_2f_driver) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.522370] (delto_3f_driver) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.528913] (delto_2f_driver) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.529158] (delto_2f_driver) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.529351] (delto_3f_driver) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.529578] (delto_2f_driver) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.529696] (delto_3f_driver) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.530027] (delto_3f_driver) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.531841] (delto_2f_driver) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.532251] (delto_3f_driver) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.598971] (delto_description) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/home/nrel/hand_3g_ws/build/delto_description/build', '--no-deps', 'symlink_data'], 'cwd': '/home/nrel/hand_3g_ws/build/delto_description', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'nrel', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/nrel', 'CONDA_SHLVL': '0', 'OLDPWD': '/home/nrel/hand_3g_ws/src', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '2177', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/nrel/hand_3g_ws/src/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'nrel', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'nrel', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/home/nrel/anaconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/NREL:@/tmp/.ICE-unix/2146,unix/NREL:/tmp/.ICE-unix/2146', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/5dde068b_5d4f_4ee3_b8ab_ac1cb412609e', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'ko_KR.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.V654D3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'GNOME_TERMINAL_SERVICE': ':1.439', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/nrel/hand_3g_ws/src/install/delto_description:/opt/ros/humble', 'CONDA_PYTHON_EXE': '/home/nrel/anaconda3/bin/python', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/nrel/hand_3g_ws/build/delto_description', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'CONDA_EXE': '/home/nrel/anaconda3/bin/conda', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/nrel/hand_3g_ws/build/delto_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/nrel/hand_3g_ws/install/delto_description/lib/python3.10/site-packages:/home/nrel/hand_3g_ws/src/install/delto_description/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'VTE_VERSION': '6800'}, 'shell': False}
+[0.600299] (-) TimerEvent: {}
+[0.672042] (delto_3f_driver) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.672209] (delto_2f_driver) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.700411] (-) TimerEvent: {}
+[0.733162] (delto_2f_driver) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.733373] (delto_3f_driver) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.759321] (delto_2f_driver) StdoutLine: {'line': b'-- Found rclcpp: 16.0.14 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.759548] (delto_3f_driver) StdoutLine: {'line': b'-- Found rclcpp: 16.0.14 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.798670] (delto_2f_driver) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.798897] (delto_3f_driver) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.800521] (-) TimerEvent: {}
+[0.803482] (delto_2f_driver) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.803742] (delto_3f_driver) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.811391] (delto_2f_driver) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.811662] (delto_3f_driver) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.822824] (delto_2f_driver) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.823198] (delto_3f_driver) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.838265] (delto_2f_driver) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.838788] (delto_3f_driver) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.845818] (delto_description) StdoutLine: {'line': b'running develop\n'}
+[0.880077] (delto_2f_driver) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.880779] (delto_3f_driver) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.882526] (delto_2f_driver) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.883346] (delto_3f_driver) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.900639] (-) TimerEvent: {}
+[0.960087] (delto_2f_driver) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[0.960249] (delto_3f_driver) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[0.985111] (delto_2f_driver) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[0.985250] (delto_3f_driver) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[1.000721] (-) TimerEvent: {}
+[1.006827] (delto_description) StdoutLine: {'line': b'running egg_info\n'}
+[1.006949] (delto_description) StdoutLine: {'line': b'creating delto_description.egg-info\n'}
+[1.007045] (delto_description) StdoutLine: {'line': b'writing delto_description.egg-info/PKG-INFO\n'}
+[1.007172] (delto_description) StdoutLine: {'line': b'writing dependency_links to delto_description.egg-info/dependency_links.txt\n'}
+[1.007400] (delto_description) StdoutLine: {'line': b'writing entry points to delto_description.egg-info/entry_points.txt\n'}
+[1.007480] (delto_description) StdoutLine: {'line': b'writing requirements to delto_description.egg-info/requires.txt\n'}
+[1.007537] (delto_description) StdoutLine: {'line': b'writing top-level names to delto_description.egg-info/top_level.txt\n'}
+[1.007657] (delto_description) StdoutLine: {'line': b"writing manifest file 'delto_description.egg-info/SOURCES.txt'\n"}
+[1.009057] (delto_description) StdoutLine: {'line': b"reading manifest file 'delto_description.egg-info/SOURCES.txt'\n"}
+[1.009748] (delto_description) StdoutLine: {'line': b"writing manifest file 'delto_description.egg-info/SOURCES.txt'\n"}
+[1.010763] (delto_description) StdoutLine: {'line': b'running build_ext\n'}
+[1.010939] (delto_description) StdoutLine: {'line': b'Creating /home/nrel/hand_3g_ws/install/delto_description/lib/python3.10/site-packages/delto-description.egg-link (link to .)\n'}
+[1.011621] (delto_description) StdoutLine: {'line': b'\n'}
+[1.011727] (delto_description) StdoutLine: {'line': b'Installed /home/nrel/hand_3g_ws/build/delto_description\n'}
+[1.011795] (delto_description) StdoutLine: {'line': b'running symlink_data\n'}
+[1.011852] (delto_description) StdoutLine: {'line': b'creating /home/nrel/hand_3g_ws/install/delto_description/share/ament_index\n'}
+[1.011969] (delto_description) StdoutLine: {'line': b'creating /home/nrel/hand_3g_ws/install/delto_description/share/ament_index/resource_index\n'}
+[1.012029] (delto_description) StdoutLine: {'line': b'creating /home/nrel/hand_3g_ws/install/delto_description/share/ament_index/resource_index/packages\n'}
+[1.012085] (delto_description) StdoutLine: {'line': b'symbolically linking /home/nrel/hand_3g_ws/build/delto_description/resource/delto_description -> /home/nrel/hand_3g_ws/install/delto_description/share/ament_index/resource_index/packages\n'}
+[1.012176] (delto_description) StdoutLine: {'line': b'symbolically linking /home/nrel/hand_3g_ws/build/delto_description/package.xml -> /home/nrel/hand_3g_ws/install/delto_description/share/delto_description\n'}
+[1.012252] (delto_description) StdoutLine: {'line': b'creating /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/launch\n'}
+[1.012307] (delto_description) StdoutLine: {'line': b'symbolically linking /home/nrel/hand_3g_ws/build/delto_description/launch/dg3f_display.launch.py -> /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/launch\n'}
+[1.012361] (delto_description) StdoutLine: {'line': b'symbolically linking /home/nrel/hand_3g_ws/build/delto_description/launch/dg2f_display.launch.py -> /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/launch\n'}
+[1.012415] (delto_description) StdoutLine: {'line': b'creating /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/urdf\n'}
+[1.012468] (delto_description) StdoutLine: {'line': b'symbolically linking /home/nrel/hand_3g_ws/build/delto_description/urdf/delto_gripper_3f.sdf -> /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/urdf\n'}
+[1.012595] (delto_description) StdoutLine: {'line': b'symbolically linking /home/nrel/hand_3g_ws/build/delto_description/urdf/delto_gripper_2f_test.urdf -> /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/urdf\n'}
+[1.012688] (delto_description) StdoutLine: {'line': b'symbolically linking /home/nrel/hand_3g_ws/build/delto_description/urdf/delto_gripper_2f.urdf -> /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/urdf\n'}
+[1.012751] (delto_description) StdoutLine: {'line': b'symbolically linking /home/nrel/hand_3g_ws/build/delto_description/urdf/delto_gripper_3f.urdf -> /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/urdf\n'}
+[1.012808] (delto_description) StdoutLine: {'line': b'creating /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/meshes\n'}
+[1.012863] (delto_description) StdoutLine: {'line': b'creating /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/meshes/DG2F\n'}
+[1.012917] (delto_description) StdoutLine: {'line': b'symbolically linking /home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_description/meshes/DG2F/delto_base_link.dae -> /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/meshes/DG2F\n'}
+[1.012974] (delto_description) StdoutLine: {'line': b'symbolically linking /home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_description/meshes/DG2F/delto_base_link.stl -> /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/meshes/DG2F\n'}
+[1.013052] (delto_description) StdoutLine: {'line': b'symbolically linking /home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_description/meshes/DG2F/TIP.stl -> /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/meshes/DG2F\n'}
+[1.013144] (delto_description) StdoutLine: {'line': b'creating /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/meshes/DG3F\n'}
+[1.013225] (delto_description) StdoutLine: {'line': b'symbolically linking /home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_description/meshes/DG3F/link_tip_high.stl -> /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/meshes/DG3F\n'}
+[1.013278] (delto_description) StdoutLine: {'line': b'symbolically linking /home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_description/meshes/DG3F/link_02.stl -> /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/meshes/DG3F\n'}
+[1.013332] (delto_description) StdoutLine: {'line': b'symbolically linking /home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_description/meshes/DG3F/link_03.stl -> /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/meshes/DG3F\n'}
+[1.013387] (delto_description) StdoutLine: {'line': b'symbolically linking /home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_description/meshes/DG3F/delto_base_link.stl -> /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/meshes/DG3F\n'}
+[1.013471] (delto_description) StdoutLine: {'line': b'symbolically linking /home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_description/meshes/DG3F/link_04.stl -> /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/meshes/DG3F\n'}
+[1.013521] (delto_description) StdoutLine: {'line': b'symbolically linking /home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_description/meshes/DG3F/link_01.stl -> /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/meshes/DG3F\n'}
+[1.013569] (delto_description) StdoutLine: {'line': b'creating /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/meshes/DG5F\n'}
+[1.013617] (delto_description) StdoutLine: {'line': b'creating /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/config\n'}
+[1.013665] (delto_description) StdoutLine: {'line': b'symbolically linking /home/nrel/hand_3g_ws/build/delto_description/config/dg2f_display.rviz -> /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/config\n'}
+[1.013713] (delto_description) StdoutLine: {'line': b'symbolically linking /home/nrel/hand_3g_ws/build/delto_description/config/dg3f_bringup_display.rviz -> /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/config\n'}
+[1.013761] (delto_description) StdoutLine: {'line': b'symbolically linking /home/nrel/hand_3g_ws/build/delto_description/config/dg3f_display.rviz -> /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/config\n'}
+[1.013813] (delto_description) StdoutLine: {'line': b'symbolically linking /home/nrel/hand_3g_ws/build/delto_description/config/initial_positions.yaml -> /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/config\n'}
+[1.013862] (delto_description) StdoutLine: {'line': b'creating /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/config/ur3\n'}
+[1.024662] (delto_3f_driver) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[1.024808] (delto_2f_driver) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[1.034101] (delto_2f_driver) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[1.034251] (delto_3f_driver) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[1.039738] (delto_description) CommandEnded: {'returncode': 0}
+[1.050173] (delto_description) JobEnded: {'identifier': 'delto_description', 'rc': 0}
+[1.050651] (delto_3f_moveit) JobStarted: {'identifier': 'delto_3f_moveit'}
+[1.056046] (delto_3f_moveit) JobProgress: {'identifier': 'delto_3f_moveit', 'progress': 'cmake'}
+[1.056386] (delto_3f_moveit) Command: {'cmd': ['/usr/bin/cmake', '/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_moveit', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/nrel/hand_3g_ws/install/delto_3f_moveit'], 'cwd': '/home/nrel/hand_3g_ws/build/delto_3f_moveit', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'nrel'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/nrel'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/nrel/hand_3g_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '2177'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/nrel/hand_3g_ws/src/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'nrel'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'nrel'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/nrel/anaconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/NREL:@/tmp/.ICE-unix/2146,unix/NREL:/tmp/.ICE-unix/2146'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/5dde068b_5d4f_4ee3_b8ab_ac1cb412609e'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'ko_KR.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.V654D3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.439'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/nrel/hand_3g_ws/install/delto_description:/home/nrel/hand_3g_ws/src/install/delto_description:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/nrel/anaconda3/bin/python'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/nrel/hand_3g_ws/build/delto_3f_moveit'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/nrel/anaconda3/bin/conda'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/nrel/hand_3g_ws/build/delto_description:/home/nrel/hand_3g_ws/install/delto_description/lib/python3.10/site-packages:/home/nrel/hand_3g_ws/src/install/delto_description/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/nrel/hand_3g_ws/src/install/delto_description:/opt/ros/humble')]), 'shell': False}
+[1.099877] (delto_2f_driver) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[1.100070] (delto_3f_driver) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[1.100161] (delto_3f_driver) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[1.100305] (delto_2f_driver) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[1.100810] (-) TimerEvent: {}
+[1.105934] (delto_3f_moveit) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[1.157763] (delto_3f_moveit) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[1.164568] (delto_3f_moveit) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[1.166578] (delto_2f_driver) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[1.166694] (delto_3f_driver) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[1.167551] (delto_2f_driver) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[1.167640] (delto_3f_driver) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[1.200928] (-) TimerEvent: {}
+[1.218583] (delto_3f_driver) StdoutLine: {'line': b'-- Found rclcpp_components: 16.0.14 (/opt/ros/humble/share/rclcpp_components/cmake)\n'}
+[1.218781] (delto_2f_driver) StdoutLine: {'line': b'-- Found rclcpp_components: 16.0.14 (/opt/ros/humble/share/rclcpp_components/cmake)\n'}
+[1.224801] (delto_3f_moveit) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[1.231655] (delto_3f_moveit) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[1.231827] (delto_3f_moveit) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[1.232168] (delto_3f_moveit) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[1.234811] (delto_3f_moveit) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[1.245190] (delto_3f_driver) StdoutLine: {'line': b'-- Found rclcpp_action: 16.0.14 (/opt/ros/humble/share/rclcpp_action/cmake)\n'}
+[1.245333] (delto_2f_driver) StdoutLine: {'line': b'-- Found rclcpp_action: 16.0.14 (/opt/ros/humble/share/rclcpp_action/cmake)\n'}
+[1.279131] (delto_3f_driver) StdoutLine: {'line': b'-- Found rclpy: 3.3.17 (/opt/ros/humble/share/rclpy/cmake)\n'}
+[1.279362] (delto_2f_driver) StdoutLine: {'line': b'-- Found rclpy: 3.3.17 (/opt/ros/humble/share/rclpy/cmake)\n'}
+[1.280537] (delto_3f_driver) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[1.280631] (delto_2f_driver) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[1.301016] (-) TimerEvent: {}
+[1.306036] (delto_3f_moveit) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[1.310626] (delto_2f_driver) StdoutLine: {'line': b'-- Found trajectory_msgs: 4.9.0 (/opt/ros/humble/share/trajectory_msgs/cmake)\n'}
+[1.310727] (delto_3f_driver) StdoutLine: {'line': b'-- Found trajectory_msgs: 4.9.0 (/opt/ros/humble/share/trajectory_msgs/cmake)\n'}
+[1.313001] (delto_3f_moveit) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[1.313257] (delto_3f_moveit) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[1.313628] (delto_3f_moveit) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[1.315823] (delto_3f_moveit) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[1.327222] (delto_2f_driver) StdoutLine: {'line': b'-- Found control_msgs: 4.8.0 (/opt/ros/humble/share/control_msgs/cmake)\n'}
+[1.327392] (delto_3f_driver) StdoutLine: {'line': b'-- Found control_msgs: 4.8.0 (/opt/ros/humble/share/control_msgs/cmake)\n'}
+[1.353496] (delto_3f_driver) StdoutLine: {'line': b'-- Found pluginlib: 5.1.0 (/opt/ros/humble/share/pluginlib/cmake)\n'}
+[1.354476] (delto_2f_driver) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[1.369457] (delto_3f_driver) StdoutLine: {'line': b'-- Found hardware_interface: 2.51.0 (/opt/ros/humble/share/hardware_interface/cmake)\n'}
+[1.401133] (-) TimerEvent: {}
+[1.435182] (delto_2f_driver) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[1.435872] (delto_2f_driver) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[1.436463] (delto_2f_driver) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[1.437867] (delto_2f_driver) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[1.439409] (delto_2f_driver) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.444594] (delto_2f_driver) StdoutLine: {'line': b'-- Generating done\n'}
+[1.446296] (delto_2f_driver) StdoutLine: {'line': b'-- Build files have been written to: /home/nrel/hand_3g_ws/build/delto_2f_driver\n'}
+[1.456121] (delto_2f_driver) CommandEnded: {'returncode': 0}
+[1.456628] (delto_2f_driver) JobProgress: {'identifier': 'delto_2f_driver', 'progress': 'build'}
+[1.457802] (delto_2f_driver) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/nrel/hand_3g_ws/build/delto_2f_driver', '--', '-j6', '-l6'], 'cwd': '/home/nrel/hand_3g_ws/build/delto_2f_driver', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'nrel'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/nrel'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/nrel/hand_3g_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '2177'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/nrel/hand_3g_ws/src/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'nrel'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'nrel'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/nrel/anaconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/NREL:@/tmp/.ICE-unix/2146,unix/NREL:/tmp/.ICE-unix/2146'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/5dde068b_5d4f_4ee3_b8ab_ac1cb412609e'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'ko_KR.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.V654D3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.439'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/nrel/hand_3g_ws/src/install/delto_description:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/nrel/anaconda3/bin/python'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/nrel/hand_3g_ws/build/delto_2f_driver'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/nrel/anaconda3/bin/conda'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/nrel/hand_3g_ws/src/install/delto_description/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/nrel/hand_3g_ws/src/install/delto_description:/opt/ros/humble')]), 'shell': False}
+[1.458408] (delto_3f_moveit) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[1.482078] (delto_3f_driver) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[1.495445] (delto_2f_driver) CommandEnded: {'returncode': 0}
+[1.495922] (delto_2f_driver) JobProgress: {'identifier': 'delto_2f_driver', 'progress': 'install'}
+[1.501215] (-) TimerEvent: {}
+[1.504570] (delto_2f_driver) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/nrel/hand_3g_ws/build/delto_2f_driver'], 'cwd': '/home/nrel/hand_3g_ws/build/delto_2f_driver', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'nrel'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/nrel'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/nrel/hand_3g_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '2177'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/nrel/hand_3g_ws/src/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'nrel'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'nrel'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/nrel/anaconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/NREL:@/tmp/.ICE-unix/2146,unix/NREL:/tmp/.ICE-unix/2146'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/5dde068b_5d4f_4ee3_b8ab_ac1cb412609e'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'ko_KR.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.V654D3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.439'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/nrel/hand_3g_ws/src/install/delto_description:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/nrel/anaconda3/bin/python'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/nrel/hand_3g_ws/build/delto_2f_driver'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/nrel/anaconda3/bin/conda'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/nrel/hand_3g_ws/src/install/delto_description/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/nrel/hand_3g_ws/src/install/delto_description:/opt/ros/humble')]), 'shell': False}
+[1.511431] (delto_2f_driver) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[1.511799] (delto_2f_driver) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[1.512037] (delto_2f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_2f_driver/lib/delto_2f_driver//delto_2f_driver.py\n'}
+[1.517677] (delto_3f_moveit) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[1.520595] (delto_2f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_2f_driver/lib//delto_utility/__init__.py\n'}
+[1.528605] (delto_2f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_2f_driver/lib//delto_utility/delto_2f_enum.py\n'}
+[1.536719] (delto_2f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_2f_driver/lib//delto_utility/delto_2f_modbus_TCP.py\n'}
+[1.544726] (delto_2f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_2f_driver/lib//delto_utility/requirements.txt\n'}
+[1.552722] (delto_2f_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_2f_driver/lib/delto_2f_driver//delto_2f_driver.py\n'}
+[1.553025] (delto_2f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_2f_driver/share/delto_2f_driver//launch/delto_2f_bringup.launch.py\n'}
+[1.559024] (delto_3f_driver) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[1.559708] (delto_3f_driver) StdoutLine: {'line': b'-- Configured cppcheck include dirs: /home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/include;/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/include/delto_3f_driver;/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src\n'}
+[1.559803] (delto_3f_driver) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[1.560350] (delto_3f_driver) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[1.561026] (delto_3f_driver) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[1.561146] (delto_2f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_2f_driver/share/ament_index/resource_index/package_run_dependencies/delto_2f_driver\n'}
+[1.561662] (delto_3f_driver) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[1.563446] (delto_3f_driver) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[1.563545] (delto_3f_driver) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[1.564019] (delto_3f_driver) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[1.565344] (delto_3f_driver) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.569294] (delto_2f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_2f_driver/share/ament_index/resource_index/parent_prefix_path/delto_2f_driver\n'}
+[1.577524] (delto_2f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_2f_driver/share/delto_2f_driver/environment/ament_prefix_path.sh\n'}
+[1.585730] (delto_2f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_2f_driver/share/delto_2f_driver/environment/ament_prefix_path.dsv\n'}
+[1.593834] (delto_2f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_2f_driver/share/delto_2f_driver/environment/path.sh\n'}
+[1.601310] (-) TimerEvent: {}
+[1.602078] (delto_2f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_2f_driver/share/delto_2f_driver/environment/path.dsv\n'}
+[1.605134] (delto_3f_moveit) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.607559] (delto_3f_moveit) StdoutLine: {'line': b'-- Generating done\n'}
+[1.608835] (delto_3f_moveit) StdoutLine: {'line': b'-- Build files have been written to: /home/nrel/hand_3g_ws/build/delto_3f_moveit\n'}
+[1.610002] (delto_2f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_2f_driver/share/delto_2f_driver/local_setup.bash\n'}
+[1.612053] (delto_3f_driver) StdoutLine: {'line': b'-- Generating done\n'}
+[1.612832] (delto_3f_moveit) CommandEnded: {'returncode': 0}
+[1.613267] (delto_3f_moveit) JobProgress: {'identifier': 'delto_3f_moveit', 'progress': 'build'}
+[1.613604] (delto_3f_moveit) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/nrel/hand_3g_ws/build/delto_3f_moveit', '--', '-j6', '-l6'], 'cwd': '/home/nrel/hand_3g_ws/build/delto_3f_moveit', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'nrel'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/nrel'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/nrel/hand_3g_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '2177'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/nrel/hand_3g_ws/src/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'nrel'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'nrel'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/nrel/anaconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/NREL:@/tmp/.ICE-unix/2146,unix/NREL:/tmp/.ICE-unix/2146'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/5dde068b_5d4f_4ee3_b8ab_ac1cb412609e'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'ko_KR.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.V654D3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.439'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/nrel/hand_3g_ws/install/delto_description:/home/nrel/hand_3g_ws/src/install/delto_description:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/nrel/anaconda3/bin/python'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/nrel/hand_3g_ws/build/delto_3f_moveit'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/nrel/anaconda3/bin/conda'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/nrel/hand_3g_ws/build/delto_description:/home/nrel/hand_3g_ws/install/delto_description/lib/python3.10/site-packages:/home/nrel/hand_3g_ws/src/install/delto_description/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/nrel/hand_3g_ws/src/install/delto_description:/opt/ros/humble')]), 'shell': False}
+[1.618083] (delto_2f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_2f_driver/share/delto_2f_driver/local_setup.sh\n'}
+[1.619754] (delto_3f_driver) StdoutLine: {'line': b'-- Build files have been written to: /home/nrel/hand_3g_ws/build/delto_3f_driver\n'}
+[1.626423] (delto_2f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_2f_driver/share/delto_2f_driver/local_setup.zsh\n'}
+[1.631089] (delto_3f_driver) CommandEnded: {'returncode': 0}
+[1.631618] (delto_3f_driver) JobProgress: {'identifier': 'delto_3f_driver', 'progress': 'build'}
+[1.632651] (delto_3f_driver) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/nrel/hand_3g_ws/build/delto_3f_driver', '--', '-j6', '-l6'], 'cwd': '/home/nrel/hand_3g_ws/build/delto_3f_driver', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'nrel'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/nrel'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/nrel/hand_3g_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '2177'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/nrel/hand_3g_ws/src/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'nrel'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'nrel'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/nrel/anaconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/NREL:@/tmp/.ICE-unix/2146,unix/NREL:/tmp/.ICE-unix/2146'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/5dde068b_5d4f_4ee3_b8ab_ac1cb412609e'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'ko_KR.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.V654D3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.439'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/nrel/hand_3g_ws/src/install/delto_description:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/nrel/anaconda3/bin/python'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/nrel/hand_3g_ws/build/delto_3f_driver'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/nrel/anaconda3/bin/conda'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/nrel/hand_3g_ws/src/install/delto_description/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/nrel/hand_3g_ws/src/install/delto_description:/opt/ros/humble')]), 'shell': False}
+[1.635069] (delto_2f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_2f_driver/share/delto_2f_driver/local_setup.dsv\n'}
+[1.643097] (delto_2f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_2f_driver/share/delto_2f_driver/package.dsv\n'}
+[1.648601] (delto_3f_moveit) CommandEnded: {'returncode': 0}
+[1.649114] (delto_3f_moveit) JobProgress: {'identifier': 'delto_3f_moveit', 'progress': 'install'}
+[1.649779] (delto_3f_moveit) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/nrel/hand_3g_ws/build/delto_3f_moveit'], 'cwd': '/home/nrel/hand_3g_ws/build/delto_3f_moveit', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'nrel'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/nrel'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/nrel/hand_3g_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '2177'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/nrel/hand_3g_ws/src/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'nrel'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'nrel'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/nrel/anaconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/NREL:@/tmp/.ICE-unix/2146,unix/NREL:/tmp/.ICE-unix/2146'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/5dde068b_5d4f_4ee3_b8ab_ac1cb412609e'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'ko_KR.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.V654D3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.439'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/nrel/hand_3g_ws/install/delto_description:/home/nrel/hand_3g_ws/src/install/delto_description:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/nrel/anaconda3/bin/python'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/nrel/hand_3g_ws/build/delto_3f_moveit'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/nrel/anaconda3/bin/conda'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/nrel/hand_3g_ws/build/delto_description:/home/nrel/hand_3g_ws/install/delto_description/lib/python3.10/site-packages:/home/nrel/hand_3g_ws/src/install/delto_description/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/nrel/hand_3g_ws/src/install/delto_description:/opt/ros/humble')]), 'shell': False}
+[1.651355] (delto_2f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_2f_driver/share/ament_index/resource_index/packages/delto_2f_driver\n'}
+[1.656366] (delto_3f_moveit) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[1.656769] (delto_3f_moveit) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[1.656968] (delto_3f_moveit) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_moveit/share/ament_index/resource_index/package_run_dependencies/delto_3f_moveit\n'}
+[1.659321] (delto_2f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_2f_driver/share/delto_2f_driver/cmake/delto_2f_driverConfig.cmake\n'}
+[1.665331] (delto_3f_moveit) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_moveit/share/ament_index/resource_index/parent_prefix_path/delto_3f_moveit\n'}
+[1.667036] (delto_2f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_2f_driver/share/delto_2f_driver/cmake/delto_2f_driverConfig-version.cmake\n'}
+[1.673450] (delto_3f_moveit) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_moveit/share/delto_3f_moveit/environment/ament_prefix_path.sh\n'}
+[1.675097] (delto_2f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_2f_driver/share/delto_2f_driver/package.xml\n'}
+[1.676815] (delto_3f_driver) StdoutLine: {'line': b'[ 14%] \x1b[32mBuilding CXX object CMakeFiles/delto_tcp.dir/src/delto_external_TCP.cpp.o\x1b[0m\n'}
+[1.681519] (delto_3f_moveit) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_moveit/share/delto_3f_moveit/environment/ament_prefix_path.dsv\n'}
+[1.684412] (delto_3f_driver) StdoutLine: {'line': b'[ 14%] Built target ament_cmake_python_symlink_delto_3f_driver\n'}
+[1.684915] (delto_2f_driver) CommandEnded: {'returncode': 0}
+[1.689760] (delto_3f_moveit) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_moveit/share/delto_3f_moveit/environment/path.sh\n'}
+[1.696075] (delto_2f_driver) JobEnded: {'identifier': 'delto_2f_driver', 'rc': 0}
+[1.697775] (delto_3f_moveit) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_moveit/share/delto_3f_moveit/environment/path.dsv\n'}
+[1.701382] (-) TimerEvent: {}
+[1.705779] (delto_3f_moveit) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_moveit/share/delto_3f_moveit/local_setup.bash\n'}
+[1.713922] (delto_3f_moveit) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_moveit/share/delto_3f_moveit/local_setup.sh\n'}
+[1.721976] (delto_3f_moveit) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_moveit/share/delto_3f_moveit/local_setup.zsh\n'}
+[1.730288] (delto_3f_moveit) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_moveit/share/delto_3f_moveit/local_setup.dsv\n'}
+[1.738107] (delto_3f_moveit) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_moveit/share/delto_3f_moveit/package.dsv\n'}
+[1.746481] (delto_3f_moveit) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_moveit/share/ament_index/resource_index/packages/delto_3f_moveit\n'}
+[1.754359] (delto_3f_moveit) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_moveit/share/delto_3f_moveit/cmake/delto_3f_moveitConfig.cmake\n'}
+[1.762291] (delto_3f_moveit) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_moveit/share/delto_3f_moveit/cmake/delto_3f_moveitConfig-version.cmake\n'}
+[1.770204] (delto_3f_moveit) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_moveit/share/delto_3f_moveit/package.xml\n'}
+[1.778359] (delto_3f_moveit) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_moveit/share/delto_3f_moveit/launch/demo.launch.py\n'}
+[1.786263] (delto_3f_moveit) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_moveit/share/delto_3f_moveit/launch/move_group.launch.py\n'}
+[1.793910] (delto_3f_moveit) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_moveit/share/delto_3f_moveit/launch/moveit_rviz.launch.py\n'}
+[1.801473] (-) TimerEvent: {}
+[1.801710] (delto_3f_moveit) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_moveit/share/delto_3f_moveit/launch/rsp.launch.py\n'}
+[1.809629] (delto_3f_moveit) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_moveit/share/delto_3f_moveit/launch/setup_assistant.launch.py\n'}
+[1.817565] (delto_3f_moveit) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_moveit/share/delto_3f_moveit/launch/spawn_controllers.launch.py\n'}
+[1.825455] (delto_3f_moveit) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_moveit/share/delto_3f_moveit/launch/static_virtual_joint_tfs.launch.py\n'}
+[1.833543] (delto_3f_moveit) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_moveit/share/delto_3f_moveit/launch/warehouse_db.launch.py\n'}
+[1.841701] (delto_3f_moveit) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_moveit/share/delto_3f_moveit/config/delto_gripper_3f.ros2_control.xacro\n'}
+[1.849584] (delto_3f_moveit) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_moveit/share/delto_3f_moveit/config/delto_gripper_3f.srdf\n'}
+[1.857558] (delto_3f_moveit) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_moveit/share/delto_3f_moveit/config/delto_gripper_3f.urdf.xacro\n'}
+[1.865586] (delto_3f_moveit) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_moveit/share/delto_3f_moveit/config/initial_positions.yaml\n'}
+[1.873470] (delto_3f_moveit) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_moveit/share/delto_3f_moveit/config/joint_limits.yaml\n'}
+[1.881255] (delto_3f_moveit) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_moveit/share/delto_3f_moveit/config/kinematics.yaml\n'}
+[1.888954] (delto_3f_moveit) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_moveit/share/delto_3f_moveit/config/moveit.rviz\n'}
+[1.896884] (delto_3f_moveit) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_moveit/share/delto_3f_moveit/config/moveit_controllers.yaml\n'}
+[1.901587] (-) TimerEvent: {}
+[1.904696] (delto_3f_moveit) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_moveit/share/delto_3f_moveit/config/pilz_cartesian_limits.yaml\n'}
+[1.912461] (delto_3f_moveit) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_moveit/share/delto_3f_moveit/config/ros2_controllers.yaml\n'}
+[1.919238] (delto_3f_driver) StdoutLine: {'line': b'running egg_info\n'}
+[1.919755] (delto_3f_driver) StdoutLine: {'line': b'creating delto_3f_driver.egg-info\n'}
+[1.919919] (delto_3f_driver) StdoutLine: {'line': b'writing delto_3f_driver.egg-info/PKG-INFO\n'}
+[1.920030] (delto_3f_driver) StdoutLine: {'line': b'writing dependency_links to delto_3f_driver.egg-info/dependency_links.txt\n'}
+[1.920280] (delto_3f_driver) StdoutLine: {'line': b'writing top-level names to delto_3f_driver.egg-info/top_level.txt\n'}
+[1.920436] (delto_3f_moveit) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_moveit/share/delto_3f_moveit/.setup_assistant\n'}
+[1.920528] (delto_3f_driver) StdoutLine: {'line': b"writing manifest file 'delto_3f_driver.egg-info/SOURCES.txt'\n"}
+[1.922282] (delto_3f_driver) StdoutLine: {'line': b"reading manifest file 'delto_3f_driver.egg-info/SOURCES.txt'\n"}
+[1.922719] (delto_3f_driver) StdoutLine: {'line': b"writing manifest file 'delto_3f_driver.egg-info/SOURCES.txt'\n"}
+[1.931045] (delto_3f_moveit) CommandEnded: {'returncode': 0}
+[1.941468] (delto_3f_moveit) JobEnded: {'identifier': 'delto_3f_moveit', 'rc': 0}
+[1.949090] (delto_3f_driver) StdoutLine: {'line': b'[ 14%] Built target ament_cmake_python_build_delto_3f_driver_egg\n'}
+[2.001698] (-) TimerEvent: {}
+[2.101929] (-) TimerEvent: {}
+[2.202188] (-) TimerEvent: {}
+[2.302444] (-) TimerEvent: {}
+[2.402688] (-) TimerEvent: {}
+[2.502906] (-) TimerEvent: {}
+[2.603135] (-) TimerEvent: {}
+[2.703356] (-) TimerEvent: {}
+[2.803604] (-) TimerEvent: {}
+[2.903853] (-) TimerEvent: {}
+[3.004095] (-) TimerEvent: {}
+[3.104322] (-) TimerEvent: {}
+[3.204543] (-) TimerEvent: {}
+[3.304793] (-) TimerEvent: {}
+[3.328361] (delto_3f_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/delto_external_TCP.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[KDeltoRecievedData DeltoTCP::Communication::get_data()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[3.328514] (delto_3f_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/delto_external_TCP.cpp:93:17:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[Kmotor_id\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[3.328575] (delto_3f_driver) StderrLine: {'line': b'   93 |         uint8_t \x1b[01;35m\x1b[Kmotor_id\x1b[m\x1b[K = response[base]; // ID\n'}
+[3.328629] (delto_3f_driver) StderrLine: {'line': b'      |                 \x1b[01;35m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[3.331049] (delto_3f_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/delto_external_TCP.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kint16_t DeltoTCP::Communication::combine_msg(uint8_t, uint8_t)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[3.331190] (delto_3f_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/delto_external_TCP.cpp:161:18:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kcomparison is always false due to limited range of data type [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wtype-limits\x07-Wtype-limits\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[3.331262] (delto_3f_driver) StderrLine: {'line': b'  161 |     if (\x1b[01;35m\x1b[Kcombined >= 0x8000\x1b[m\x1b[K)\n'}
+[3.331312] (delto_3f_driver) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K~~~~~~~~~^~~~~~~~~\x1b[m\x1b[K\n'}
+[3.404885] (-) TimerEvent: {}
+[3.505112] (-) TimerEvent: {}
+[3.605425] (-) TimerEvent: {}
+[3.705671] (-) TimerEvent: {}
+[3.805924] (-) TimerEvent: {}
+[3.906163] (-) TimerEvent: {}
+[4.006408] (-) TimerEvent: {}
+[4.106621] (-) TimerEvent: {}
+[4.206843] (-) TimerEvent: {}
+[4.307090] (-) TimerEvent: {}
+[4.386453] (delto_3f_driver) StdoutLine: {'line': b'[ 28%] \x1b[32m\x1b[1mLinking CXX shared library libdelto_tcp.so\x1b[0m\n'}
+[4.407181] (-) TimerEvent: {}
+[4.507438] (-) TimerEvent: {}
+[4.566216] (delto_3f_driver) StdoutLine: {'line': b'[ 28%] Built target delto_tcp\n'}
+[4.584174] (delto_3f_driver) StdoutLine: {'line': b'[ 57%] \x1b[32mBuilding CXX object CMakeFiles/delto_3f_driver.dir/src/system_interface.cpp.o\x1b[0m\n'}
+[4.584318] (delto_3f_driver) StdoutLine: {'line': b'[ 57%] \x1b[32mBuilding CXX object CMakeFiles/delto_3f_driver.dir/src/delto_3f_external_driver.cpp.o\x1b[0m\n'}
+[4.607557] (-) TimerEvent: {}
+[4.707800] (-) TimerEvent: {}
+[4.808045] (-) TimerEvent: {}
+[4.908265] (-) TimerEvent: {}
+[5.008506] (-) TimerEvent: {}
+[5.108755] (-) TimerEvent: {}
+[5.211554] (-) TimerEvent: {}
+[5.311814] (-) TimerEvent: {}
+[5.412081] (-) TimerEvent: {}
+[5.512317] (-) TimerEvent: {}
+[5.612567] (-) TimerEvent: {}
+[5.712822] (-) TimerEvent: {}
+[5.813077] (-) TimerEvent: {}
+[5.913349] (-) TimerEvent: {}
+[6.013632] (-) TimerEvent: {}
+[6.113890] (-) TimerEvent: {}
+[6.214152] (-) TimerEvent: {}
+[6.314380] (-) TimerEvent: {}
+[6.414630] (-) TimerEvent: {}
+[6.514881] (-) TimerEvent: {}
+[6.615147] (-) TimerEvent: {}
+[6.715396] (-) TimerEvent: {}
+[6.815624] (-) TimerEvent: {}
+[6.915882] (-) TimerEvent: {}
+[7.016147] (-) TimerEvent: {}
+[7.116380] (-) TimerEvent: {}
+[7.216646] (-) TimerEvent: {}
+[7.316920] (-) TimerEvent: {}
+[7.417148] (-) TimerEvent: {}
+[7.517398] (-) TimerEvent: {}
+[7.617654] (-) TimerEvent: {}
+[7.717910] (-) TimerEvent: {}
+[7.818168] (-) TimerEvent: {}
+[7.827320] (delto_3f_driver) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24\x1b[m\x1b[K,\n'}
+[7.827462] (delto_3f_driver) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/experimental/subscription_intra_process_base.hpp:27\x1b[m\x1b[K,\n'}
+[7.827525] (delto_3f_driver) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/experimental/ros_message_intra_process_buffer.hpp:25\x1b[m\x1b[K,\n'}
+[7.827577] (delto_3f_driver) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/experimental/intra_process_manager.hpp:31\x1b[m\x1b[K,\n'}
+[7.827627] (delto_3f_driver) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/publisher.hpp:35\x1b[m\x1b[K,\n'}
+[7.827675] (delto_3f_driver) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/include/system_interface.hpp:11\x1b[m\x1b[K,\n'}
+[7.827723] (delto_3f_driver) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/system_interface.cpp:1\x1b[m\x1b[K:\n'}
+[7.827771] (delto_3f_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/system_interface.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual rclcpp_lifecycle::node_interfaces::LifecycleNodeInterface::CallbackReturn delto_3f_driver::SystemInterface::on_init(const hardware_interface::HardwareInfo&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[7.827834] (delto_3f_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/system_interface.cpp:48:56:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kformat \xe2\x80\x98\x1b[01m\x1b[K%d\x1b[m\x1b[K\xe2\x80\x99 expects argument of type \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99, but argument 5 has type \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<hardware_interface::InterfaceInfo>::size_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Klong unsigned int\x1b[m\x1b[K\xe2\x80\x99} [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=\x07-Wformat=\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[7.827887] (delto_3f_driver) StderrLine: {'line': b'   48 |                 rclcpp::get_logger("SystemInterface"), \x1b[01;35m\x1b[K" \'%d\' needs a %s command interface."\x1b[m\x1b[K,\n'}
+[7.827935] (delto_3f_driver) StderrLine: {'line': b'      |                                                        \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[7.827982] (delto_3f_driver) StderrLine: {'line': b'   49 |                 \x1b[32m\x1b[Kjoint.command_interfaces.size()\x1b[m\x1b[K, joint.command_interfaces[0].name.c_str());\n'}
+[7.828029] (delto_3f_driver) StderrLine: {'line': b'      |                 \x1b[32m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K         \n'}
+[7.828076] (delto_3f_driver) StderrLine: {'line': b'      |                                              \x1b[32m\x1b[K|\x1b[m\x1b[K\n'}
+[7.828133] (delto_3f_driver) StderrLine: {'line': b'      |                                              \x1b[32m\x1b[Kstd::vector<hardware_interface::InterfaceInfo>::size_type {aka long unsigned int}\x1b[m\x1b[K\n'}
+[7.828183] (delto_3f_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/system_interface.cpp:48:60:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kformat string is defined here\n'}
+[7.828231] (delto_3f_driver) StderrLine: {'line': b'   48 |                 rclcpp::get_logger("SystemInterface"), " \'\x1b[01;36m\x1b[K%d\x1b[m\x1b[K\' needs a %s command interface.",\n'}
+[7.828278] (delto_3f_driver) StderrLine: {'line': b'      |                                                           \x1b[01;36m\x1b[K~^\x1b[m\x1b[K\n'}
+[7.828324] (delto_3f_driver) StderrLine: {'line': b'      |                                                            \x1b[01;36m\x1b[K|\x1b[m\x1b[K\n'}
+[7.828371] (delto_3f_driver) StderrLine: {'line': b'      |                                                            \x1b[01;36m\x1b[Kint\x1b[m\x1b[K\n'}
+[7.828421] (delto_3f_driver) StderrLine: {'line': b'      |                                                           \x1b[32m\x1b[K%ld\x1b[m\x1b[K\n'}
+[7.828638] (delto_3f_driver) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24\x1b[m\x1b[K,\n'}
+[7.828727] (delto_3f_driver) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/experimental/subscription_intra_process_base.hpp:27\x1b[m\x1b[K,\n'}
+[7.828783] (delto_3f_driver) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/experimental/ros_message_intra_process_buffer.hpp:25\x1b[m\x1b[K,\n'}
+[7.828835] (delto_3f_driver) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/experimental/intra_process_manager.hpp:31\x1b[m\x1b[K,\n'}
+[7.828885] (delto_3f_driver) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/publisher.hpp:35\x1b[m\x1b[K,\n'}
+[7.828934] (delto_3f_driver) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/include/system_interface.hpp:11\x1b[m\x1b[K,\n'}
+[7.828982] (delto_3f_driver) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/system_interface.cpp:1\x1b[m\x1b[K:\n'}
+[7.829029] (delto_3f_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/system_interface.cpp:62:13:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kformat \xe2\x80\x98\x1b[01m\x1b[K%s\x1b[m\x1b[K\xe2\x80\x99 expects a matching \xe2\x80\x98\x1b[01m\x1b[Kchar*\x1b[m\x1b[K\xe2\x80\x99 argument [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=\x07-Wformat=\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[7.829084] (delto_3f_driver) StderrLine: {'line': b'   62 |             \x1b[01;35m\x1b[K"Joint \'%s\' needs the following state interfaces in this order: %s, %s, %s."\x1b[m\x1b[K,\n'}
+[7.829143] (delto_3f_driver) StderrLine: {'line': b'      |             \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[7.829192] (delto_3f_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/system_interface.cpp:62:86:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kformat string is defined here\n'}
+[7.829240] (delto_3f_driver) StderrLine: {'line': b'   62 |  \'%s\' needs the following state interfaces in this order: %s, %s, \x1b[01;36m\x1b[K%s\x1b[m\x1b[K.",\n'}
+[7.829287] (delto_3f_driver) StderrLine: {'line': b'      |                                                                   \x1b[01;36m\x1b[K~^\x1b[m\x1b[K\n'}
+[7.829334] (delto_3f_driver) StderrLine: {'line': b'      |                                                                    \x1b[01;36m\x1b[K|\x1b[m\x1b[K\n'}
+[7.829380] (delto_3f_driver) StderrLine: {'line': b'      |                                                                    \x1b[01;36m\x1b[Kchar*\x1b[m\x1b[K\n'}
+[7.829426] (delto_3f_driver) StderrLine: {'line': b'\n'}
+[7.829888] (delto_3f_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/system_interface.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual rclcpp_lifecycle::node_interfaces::LifecycleNodeInterface::CallbackReturn delto_3f_driver::SystemInterface::on_deactivate(const rclcpp_lifecycle::State&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[7.829978] (delto_3f_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/system_interface.cpp:75:116:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kprevious_state\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[7.830036] (delto_3f_driver) StderrLine: {'line': b'   75 | temInterface::on_deactivate(\x1b[01;35m\x1b[Kconst rclcpp_lifecycle::State & previous_state\x1b[m\x1b[K)\n'}
+[7.830088] (delto_3f_driver) StderrLine: {'line': b'      |                             \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[7.830151] (delto_3f_driver) StderrLine: {'line': b'\n'}
+[7.839122] (delto_3f_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/system_interface.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual delto_3f_driver::SystemInterface::return_type delto_3f_driver::SystemInterface::read(const rclcpp::Time&, const rclcpp::Duration&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[7.839260] (delto_3f_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/system_interface.cpp:145:24:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Ktime\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[7.839322] (delto_3f_driver) StderrLine: {'line': b'  145 |   \x1b[01;35m\x1b[Kconst rclcpp::Time & time\x1b[m\x1b[K, const rclcpp::Duration & period)\n'}
+[7.839376] (delto_3f_driver) StderrLine: {'line': b'      |   \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~^~~~\x1b[m\x1b[K\n'}
+[7.918257] (-) TimerEvent: {}
+[8.018515] (-) TimerEvent: {}
+[8.118752] (-) TimerEvent: {}
+[8.219000] (-) TimerEvent: {}
+[8.319245] (-) TimerEvent: {}
+[8.361731] (delto_3f_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/delto_3f_external_driver.cpp:\x1b[m\x1b[K In lambda function:\n'}
+[8.361868] (delto_3f_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/delto_3f_external_driver.cpp:41:130:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kmsg\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[8.361931] (delto_3f_driver) StderrLine: {'line': b'   41 |     grasp_sub = this->create_subscription<std_msgs::msg::Int32>("gripper/cmd", qos, [this](\x1b[01;35m\x1b[Kconst std_msgs::msg::Int32::SharedPtr msg\x1b[m\x1b[K) { /* Callback implementation */ });\n'}
+[8.361996] (delto_3f_driver) StderrLine: {'line': b'      |                                                                                            \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~\x1b[m\x1b[K\n'}
+[8.375379] (delto_3f_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/delto_3f_external_driver.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Krclcpp_action::GoalResponse DeltoExternalDriver::handle_goal(const GoalUUID&, std::shared_ptr<const control_msgs::action::FollowJointTrajectory_Goal_<std::allocator<void> > >)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[8.375515] (delto_3f_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/delto_3f_external_driver.cpp:77:36:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kuuid\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[8.375577] (delto_3f_driver) StderrLine: {'line': b'   77 |     \x1b[01;35m\x1b[Kconst rclcpp_action::GoalUUID &uuid\x1b[m\x1b[K,\n'}
+[8.375630] (delto_3f_driver) StderrLine: {'line': b'      |     \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~\x1b[m\x1b[K\n'}
+[8.375681] (delto_3f_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/delto_3f_external_driver.cpp:78:56:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kgoal\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[8.375740] (delto_3f_driver) StderrLine: {'line': b'   78 |     \x1b[01;35m\x1b[Kstd::shared_ptr<const FollowJointTrajectory::Goal> goal\x1b[m\x1b[K)\n'}
+[8.375796] (delto_3f_driver) StderrLine: {'line': b'      |     \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~\x1b[m\x1b[K\n'}
+[8.375912] (delto_3f_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/delto_3f_external_driver.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Krclcpp_action::CancelResponse DeltoExternalDriver::handle_cancel(std::shared_ptr<rclcpp_action::ServerGoalHandle<control_msgs::action::FollowJointTrajectory> >)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[8.375994] (delto_3f_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/delto_3f_external_driver.cpp:85:60:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kgoal_handle\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[8.376061] (delto_3f_driver) StderrLine: {'line': b'   85 |     \x1b[01;35m\x1b[Kconst std::shared_ptr<GoalHandleFollowJointTrajectory> goal_handle\x1b[m\x1b[K)\n'}
+[8.376128] (delto_3f_driver) StderrLine: {'line': b'      |     \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[8.383357] (delto_3f_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/delto_3f_external_driver.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid DeltoExternalDriver::execute_callback(std::shared_ptr<rclcpp_action::ServerGoalHandle<control_msgs::action::FollowJointTrajectory> >)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[8.383494] (delto_3f_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/delto_3f_external_driver.cpp:137:19:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kcomparison of integer expressions of different signedness: \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99 and \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<std::vector<double, std::allocator<double> > >::size_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Klong unsigned int\x1b[m\x1b[K\xe2\x80\x99} [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare\x07-Wsign-compare\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[8.383558] (delto_3f_driver) StderrLine: {'line': b'  137 |         if (\x1b[01;35m\x1b[Kindex < trajecotry_joint_list.size()\x1b[m\x1b[K)\n'}
+[8.383612] (delto_3f_driver) StderrLine: {'line': b'      |             \x1b[01;35m\x1b[K~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[8.384236] (delto_3f_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/delto_3f_external_driver.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid DeltoExternalDriver::execute_callback_test(std::shared_ptr<rclcpp_action::ServerGoalHandle<control_msgs::action::FollowJointTrajectory> >)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[8.384326] (delto_3f_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/delto_3f_external_driver.cpp:195:19:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kcomparison of integer expressions of different signedness: \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99 and \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<trajectory_msgs::msg::JointTrajectoryPoint_<std::allocator<void> >, std::allocator<trajectory_msgs::msg::JointTrajectoryPoint_<std::allocator<void> > > >::size_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Klong unsigned int\x1b[m\x1b[K\xe2\x80\x99} [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare\x07-Wsign-compare\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[8.384387] (delto_3f_driver) StderrLine: {'line': b'  195 |         if (\x1b[01;35m\x1b[Kindex < goal->trajectory.points.size()\x1b[m\x1b[K)\n'}
+[8.384448] (delto_3f_driver) StderrLine: {'line': b'      |             \x1b[01;35m\x1b[K~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[8.419332] (-) TimerEvent: {}
+[8.519558] (-) TimerEvent: {}
+[8.619805] (-) TimerEvent: {}
+[8.720049] (-) TimerEvent: {}
+[8.820298] (-) TimerEvent: {}
+[8.920548] (-) TimerEvent: {}
+[9.020792] (-) TimerEvent: {}
+[9.121042] (-) TimerEvent: {}
+[9.221272] (-) TimerEvent: {}
+[9.321536] (-) TimerEvent: {}
+[9.421807] (-) TimerEvent: {}
+[9.522067] (-) TimerEvent: {}
+[9.622364] (-) TimerEvent: {}
+[9.722669] (-) TimerEvent: {}
+[9.822917] (-) TimerEvent: {}
+[9.923175] (-) TimerEvent: {}
+[10.023418] (-) TimerEvent: {}
+[10.123659] (-) TimerEvent: {}
+[10.223907] (-) TimerEvent: {}
+[10.324190] (-) TimerEvent: {}
+[10.424437] (-) TimerEvent: {}
+[10.524686] (-) TimerEvent: {}
+[10.624929] (-) TimerEvent: {}
+[10.725194] (-) TimerEvent: {}
+[10.825463] (-) TimerEvent: {}
+[10.925707] (-) TimerEvent: {}
+[11.025927] (-) TimerEvent: {}
+[11.126171] (-) TimerEvent: {}
+[11.226392] (-) TimerEvent: {}
+[11.326683] (-) TimerEvent: {}
+[11.426913] (-) TimerEvent: {}
+[11.527163] (-) TimerEvent: {}
+[11.627405] (-) TimerEvent: {}
+[11.727627] (-) TimerEvent: {}
+[11.827875] (-) TimerEvent: {}
+[11.928092] (-) TimerEvent: {}
+[12.028314] (-) TimerEvent: {}
+[12.128570] (-) TimerEvent: {}
+[12.228820] (-) TimerEvent: {}
+[12.329109] (-) TimerEvent: {}
+[12.429329] (-) TimerEvent: {}
+[12.529562] (-) TimerEvent: {}
+[12.629774] (-) TimerEvent: {}
+[12.730019] (-) TimerEvent: {}
+[12.830288] (-) TimerEvent: {}
+[12.930526] (-) TimerEvent: {}
+[13.030761] (-) TimerEvent: {}
+[13.131001] (-) TimerEvent: {}
+[13.231233] (-) TimerEvent: {}
+[13.331469] (-) TimerEvent: {}
+[13.431711] (-) TimerEvent: {}
+[13.531953] (-) TimerEvent: {}
+[13.632174] (-) TimerEvent: {}
+[13.732408] (-) TimerEvent: {}
+[13.832648] (-) TimerEvent: {}
+[13.932861] (-) TimerEvent: {}
+[14.033095] (-) TimerEvent: {}
+[14.133313] (-) TimerEvent: {}
+[14.233548] (-) TimerEvent: {}
+[14.333790] (-) TimerEvent: {}
+[14.434034] (-) TimerEvent: {}
+[14.534251] (-) TimerEvent: {}
+[14.634488] (-) TimerEvent: {}
+[14.734734] (-) TimerEvent: {}
+[14.834973] (-) TimerEvent: {}
+[14.935181] (-) TimerEvent: {}
+[15.035421] (-) TimerEvent: {}
+[15.135661] (-) TimerEvent: {}
+[15.235894] (-) TimerEvent: {}
+[15.336134] (-) TimerEvent: {}
+[15.436346] (-) TimerEvent: {}
+[15.536583] (-) TimerEvent: {}
+[15.636823] (-) TimerEvent: {}
+[15.737061] (-) TimerEvent: {}
+[15.837280] (-) TimerEvent: {}
+[15.937516] (-) TimerEvent: {}
+[16.037766] (-) TimerEvent: {}
+[16.138013] (-) TimerEvent: {}
+[16.238293] (-) TimerEvent: {}
+[16.338802] (-) TimerEvent: {}
+[16.439079] (-) TimerEvent: {}
+[16.539307] (-) TimerEvent: {}
+[16.639559] (-) TimerEvent: {}
+[16.739809] (-) TimerEvent: {}
+[16.840065] (-) TimerEvent: {}
+[16.940329] (-) TimerEvent: {}
+[17.040553] (-) TimerEvent: {}
+[17.140773] (-) TimerEvent: {}
+[17.181866] (delto_3f_driver) StdoutLine: {'line': b'[ 71%] \x1b[32m\x1b[1mLinking CXX shared library libdelto_3f_driver.so\x1b[0m\n'}
+[17.240889] (-) TimerEvent: {}
+[17.341124] (-) TimerEvent: {}
+[17.441365] (-) TimerEvent: {}
+[17.541593] (-) TimerEvent: {}
+[17.641846] (-) TimerEvent: {}
+[17.742059] (-) TimerEvent: {}
+[17.842284] (-) TimerEvent: {}
+[17.942530] (-) TimerEvent: {}
+[17.977006] (delto_3f_driver) StdoutLine: {'line': b'[ 71%] Built target delto_3f_driver\n'}
+[17.995603] (delto_3f_driver) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding CXX object CMakeFiles/delto_3f_external_driver_node.dir/src/delto_3f_external_driver.cpp.o\x1b[0m\n'}
+[18.042646] (-) TimerEvent: {}
+[18.142896] (-) TimerEvent: {}
+[18.243144] (-) TimerEvent: {}
+[18.343383] (-) TimerEvent: {}
+[18.443628] (-) TimerEvent: {}
+[18.543874] (-) TimerEvent: {}
+[18.644126] (-) TimerEvent: {}
+[18.744344] (-) TimerEvent: {}
+[18.844563] (-) TimerEvent: {}
+[18.944807] (-) TimerEvent: {}
+[19.045068] (-) TimerEvent: {}
+[19.145327] (-) TimerEvent: {}
+[19.245570] (-) TimerEvent: {}
+[19.345819] (-) TimerEvent: {}
+[19.446074] (-) TimerEvent: {}
+[19.546301] (-) TimerEvent: {}
+[19.646545] (-) TimerEvent: {}
+[19.746789] (-) TimerEvent: {}
+[19.847040] (-) TimerEvent: {}
+[19.947299] (-) TimerEvent: {}
+[20.047546] (-) TimerEvent: {}
+[20.147766] (-) TimerEvent: {}
+[20.248006] (-) TimerEvent: {}
+[20.348193] (-) TimerEvent: {}
+[20.448435] (-) TimerEvent: {}
+[20.548690] (-) TimerEvent: {}
+[20.648937] (-) TimerEvent: {}
+[20.749184] (-) TimerEvent: {}
+[20.849427] (-) TimerEvent: {}
+[20.949648] (-) TimerEvent: {}
+[21.049894] (-) TimerEvent: {}
+[21.150178] (-) TimerEvent: {}
+[21.250420] (-) TimerEvent: {}
+[21.350664] (-) TimerEvent: {}
+[21.450913] (-) TimerEvent: {}
+[21.551166] (-) TimerEvent: {}
+[21.651413] (-) TimerEvent: {}
+[21.751662] (-) TimerEvent: {}
+[21.819296] (delto_3f_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/delto_3f_external_driver.cpp:\x1b[m\x1b[K In lambda function:\n'}
+[21.819428] (delto_3f_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/delto_3f_external_driver.cpp:41:130:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kmsg\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[21.819498] (delto_3f_driver) StderrLine: {'line': b'   41 | per/cmd", qos, [this](\x1b[01;35m\x1b[Kconst std_msgs::msg::Int32::SharedPtr msg\x1b[m\x1b[K) { /* Callback implementation */ });\n'}
+[21.819555] (delto_3f_driver) StderrLine: {'line': b'      |                       \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~\x1b[m\x1b[K\n'}
+[21.819605] (delto_3f_driver) StderrLine: {'line': b'\n'}
+[21.832255] (delto_3f_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/delto_3f_external_driver.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Krclcpp_action::GoalResponse DeltoExternalDriver::handle_goal(const GoalUUID&, std::shared_ptr<const control_msgs::action::FollowJointTrajectory_Goal_<std::allocator<void> > >)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[21.832387] (delto_3f_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/delto_3f_external_driver.cpp:77:36:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kuuid\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[21.832447] (delto_3f_driver) StderrLine: {'line': b'   77 |     \x1b[01;35m\x1b[Kconst rclcpp_action::GoalUUID &uuid\x1b[m\x1b[K,\n'}
+[21.832499] (delto_3f_driver) StderrLine: {'line': b'      |     \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~\x1b[m\x1b[K\n'}
+[21.832548] (delto_3f_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/delto_3f_external_driver.cpp:78:56:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kgoal\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[21.832665] (delto_3f_driver) StderrLine: {'line': b'   78 |     \x1b[01;35m\x1b[Kstd::shared_ptr<const FollowJointTrajectory::Goal> goal\x1b[m\x1b[K)\n'}
+[21.832716] (delto_3f_driver) StderrLine: {'line': b'      |     \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~\x1b[m\x1b[K\n'}
+[21.832763] (delto_3f_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/delto_3f_external_driver.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Krclcpp_action::CancelResponse DeltoExternalDriver::handle_cancel(std::shared_ptr<rclcpp_action::ServerGoalHandle<control_msgs::action::FollowJointTrajectory> >)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[21.832816] (delto_3f_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/delto_3f_external_driver.cpp:85:60:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kgoal_handle\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[21.832866] (delto_3f_driver) StderrLine: {'line': b'   85 |     \x1b[01;35m\x1b[Kconst std::shared_ptr<GoalHandleFollowJointTrajectory> goal_handle\x1b[m\x1b[K)\n'}
+[21.832912] (delto_3f_driver) StderrLine: {'line': b'      |     \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[21.839830] (delto_3f_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/delto_3f_external_driver.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid DeltoExternalDriver::execute_callback(std::shared_ptr<rclcpp_action::ServerGoalHandle<control_msgs::action::FollowJointTrajectory> >)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[21.839960] (delto_3f_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/delto_3f_external_driver.cpp:137:19:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kcomparison of integer expressions of different signedness: \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99 and \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<std::vector<double, std::allocator<double> > >::size_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Klong unsigned int\x1b[m\x1b[K\xe2\x80\x99} [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare\x07-Wsign-compare\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[21.840035] (delto_3f_driver) StderrLine: {'line': b'  137 |         if (\x1b[01;35m\x1b[Kindex < trajecotry_joint_list.size()\x1b[m\x1b[K)\n'}
+[21.840093] (delto_3f_driver) StderrLine: {'line': b'      |             \x1b[01;35m\x1b[K~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[21.840730] (delto_3f_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/delto_3f_external_driver.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid DeltoExternalDriver::execute_callback_test(std::shared_ptr<rclcpp_action::ServerGoalHandle<control_msgs::action::FollowJointTrajectory> >)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[21.840817] (delto_3f_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/delto_3f_external_driver.cpp:195:19:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kcomparison of integer expressions of different signedness: \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99 and \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<trajectory_msgs::msg::JointTrajectoryPoint_<std::allocator<void> >, std::allocator<trajectory_msgs::msg::JointTrajectoryPoint_<std::allocator<void> > > >::size_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Klong unsigned int\x1b[m\x1b[K\xe2\x80\x99} [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare\x07-Wsign-compare\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[21.840880] (delto_3f_driver) StderrLine: {'line': b'  195 |         if (\x1b[01;35m\x1b[Kindex < goal->trajectory.points.size()\x1b[m\x1b[K)\n'}
+[21.840931] (delto_3f_driver) StderrLine: {'line': b'      |             \x1b[01;35m\x1b[K~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[21.851774] (-) TimerEvent: {}
+[21.952010] (-) TimerEvent: {}
+[22.052270] (-) TimerEvent: {}
+[22.152518] (-) TimerEvent: {}
+[22.252764] (-) TimerEvent: {}
+[22.353007] (-) TimerEvent: {}
+[22.453232] (-) TimerEvent: {}
+[22.553476] (-) TimerEvent: {}
+[22.653719] (-) TimerEvent: {}
+[22.753971] (-) TimerEvent: {}
+[22.854181] (-) TimerEvent: {}
+[22.954423] (-) TimerEvent: {}
+[23.054669] (-) TimerEvent: {}
+[23.154891] (-) TimerEvent: {}
+[23.255147] (-) TimerEvent: {}
+[23.355390] (-) TimerEvent: {}
+[23.455635] (-) TimerEvent: {}
+[23.555881] (-) TimerEvent: {}
+[23.656132] (-) TimerEvent: {}
+[23.756372] (-) TimerEvent: {}
+[23.856618] (-) TimerEvent: {}
+[23.956864] (-) TimerEvent: {}
+[24.057070] (-) TimerEvent: {}
+[24.157300] (-) TimerEvent: {}
+[24.257562] (-) TimerEvent: {}
+[24.357815] (-) TimerEvent: {}
+[24.458066] (-) TimerEvent: {}
+[24.558293] (-) TimerEvent: {}
+[24.658539] (-) TimerEvent: {}
+[24.758787] (-) TimerEvent: {}
+[24.859032] (-) TimerEvent: {}
+[24.959287] (-) TimerEvent: {}
+[25.059507] (-) TimerEvent: {}
+[25.159754] (-) TimerEvent: {}
+[25.260005] (-) TimerEvent: {}
+[25.360186] (-) TimerEvent: {}
+[25.460437] (-) TimerEvent: {}
+[25.560668] (-) TimerEvent: {}
+[25.660927] (-) TimerEvent: {}
+[25.761214] (-) TimerEvent: {}
+[25.861428] (-) TimerEvent: {}
+[25.961665] (-) TimerEvent: {}
+[26.061877] (-) TimerEvent: {}
+[26.162120] (-) TimerEvent: {}
+[26.262338] (-) TimerEvent: {}
+[26.362573] (-) TimerEvent: {}
+[26.462813] (-) TimerEvent: {}
+[26.563055] (-) TimerEvent: {}
+[26.663273] (-) TimerEvent: {}
+[26.763506] (-) TimerEvent: {}
+[26.863741] (-) TimerEvent: {}
+[26.963979] (-) TimerEvent: {}
+[27.064181] (-) TimerEvent: {}
+[27.164396] (-) TimerEvent: {}
+[27.264642] (-) TimerEvent: {}
+[27.364878] (-) TimerEvent: {}
+[27.465121] (-) TimerEvent: {}
+[27.565337] (-) TimerEvent: {}
+[27.665551] (-) TimerEvent: {}
+[27.765794] (-) TimerEvent: {}
+[27.866036] (-) TimerEvent: {}
+[27.966265] (-) TimerEvent: {}
+[28.066503] (-) TimerEvent: {}
+[28.166742] (-) TimerEvent: {}
+[28.266957] (-) TimerEvent: {}
+[28.367187] (-) TimerEvent: {}
+[28.467420] (-) TimerEvent: {}
+[28.567658] (-) TimerEvent: {}
+[28.667899] (-) TimerEvent: {}
+[28.768144] (-) TimerEvent: {}
+[28.868381] (-) TimerEvent: {}
+[28.968616] (-) TimerEvent: {}
+[29.068846] (-) TimerEvent: {}
+[29.169087] (-) TimerEvent: {}
+[29.269304] (-) TimerEvent: {}
+[29.369535] (-) TimerEvent: {}
+[29.469788] (-) TimerEvent: {}
+[29.570086] (-) TimerEvent: {}
+[29.670341] (-) TimerEvent: {}
+[29.770595] (-) TimerEvent: {}
+[29.870845] (-) TimerEvent: {}
+[29.971073] (-) TimerEvent: {}
+[30.071306] (-) TimerEvent: {}
+[30.171557] (-) TimerEvent: {}
+[30.271773] (-) TimerEvent: {}
+[30.372029] (-) TimerEvent: {}
+[30.470727] (delto_3f_driver) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable delto_3f_external_driver_node\x1b[0m\n'}
+[30.472117] (-) TimerEvent: {}
+[30.572320] (-) TimerEvent: {}
+[30.672616] (-) TimerEvent: {}
+[30.772905] (-) TimerEvent: {}
+[30.873138] (-) TimerEvent: {}
+[30.973381] (-) TimerEvent: {}
+[31.073633] (-) TimerEvent: {}
+[31.148767] (delto_3f_driver) StdoutLine: {'line': b'[100%] Built target delto_3f_external_driver_node\n'}
+[31.158369] (delto_3f_driver) CommandEnded: {'returncode': 0}
+[31.158945] (delto_3f_driver) JobProgress: {'identifier': 'delto_3f_driver', 'progress': 'install'}
+[31.159289] (delto_3f_driver) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/nrel/hand_3g_ws/build/delto_3f_driver'], 'cwd': '/home/nrel/hand_3g_ws/build/delto_3f_driver', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'nrel'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/nrel'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/nrel/hand_3g_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '2177'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/nrel/hand_3g_ws/src/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'nrel'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'nrel'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/nrel/anaconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/NREL:@/tmp/.ICE-unix/2146,unix/NREL:/tmp/.ICE-unix/2146'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/5dde068b_5d4f_4ee3_b8ab_ac1cb412609e'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'ko_KR.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.V654D3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.439'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/nrel/hand_3g_ws/src/install/delto_description:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/nrel/anaconda3/bin/python'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/nrel/hand_3g_ws/build/delto_3f_driver'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/nrel/anaconda3/bin/conda'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/nrel/hand_3g_ws/src/install/delto_description/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/nrel/hand_3g_ws/src/install/delto_description:/opt/ros/humble')]), 'shell': False}
+[31.166235] (delto_3f_driver) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[31.167137] (delto_3f_driver) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[31.167429] (delto_3f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/lib/libdelto_3f_driver.so\n'}
+[31.173727] (-) TimerEvent: {}
+[31.175034] (delto_3f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/lib/libdelto_tcp.so\n'}
+[31.182574] (delto_3f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/lib/delto_3f_driver/delto_3f_external_driver_node\n'}
+[31.190416] (delto_3f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/include//delto_3f_external_driver.hpp\n'}
+[31.197848] (delto_3f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/include//delto_external_TCP.hpp\n'}
+[31.205621] (delto_3f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/include//system_interface.hpp\n'}
+[31.213518] (delto_3f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver//launch/delto_3f_bringup.launch.py\n'}
+[31.220934] (delto_3f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver//launch/delto_3f_ros2_control.launch.py\n'}
+[31.228537] (delto_3f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver//controller/delto_3f_controller.yaml\n'}
+[31.236292] (delto_3f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver//urdf/delto_3f_driver.urdf\n'}
+[31.243687] (delto_3f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver//urdf/delto_3f_driver.xacro\n'}
+[31.251246] (delto_3f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver//cfg/delto_3f_driver.yaml\n'}
+[31.258988] (delto_3f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/lib//delto_utility/__init__.py\n'}
+[31.266398] (delto_3f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/lib//delto_utility/delto_3f_enum.py\n'}
+[31.273832] (delto_3f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/lib//delto_utility/delto_external_TCP.py\n'}
+[31.273964] (-) TimerEvent: {}
+[31.281398] (delto_3f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/lib//delto_utility/delto_modbus_TCP.py\n'}
+[31.288862] (delto_3f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/lib//delto_utility/gripper_publisher.py\n'}
+[31.296368] (delto_3f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/lib/delto_3f_driver//delto_3f_driver.py\n'}
+[31.304454] (delto_3f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver/environment/pythonpath.sh\n'}
+[31.312054] (delto_3f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver/environment/pythonpath.dsv\n'}
+[31.319763] (delto_3f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/local/lib/python3.10/dist-packages/delto_3f_driver-0.0.1-py3.10.egg-info/PKG-INFO\n'}
+[31.327201] (delto_3f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/local/lib/python3.10/dist-packages/delto_3f_driver-0.0.1-py3.10.egg-info/SOURCES.txt\n'}
+[31.334677] (delto_3f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/local/lib/python3.10/dist-packages/delto_3f_driver-0.0.1-py3.10.egg-info/dependency_links.txt\n'}
+[31.342148] (delto_3f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/local/lib/python3.10/dist-packages/delto_3f_driver-0.0.1-py3.10.egg-info/top_level.txt\n'}
+[31.350012] (delto_3f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/local/lib/python3.10/dist-packages/delto_3f_driver/__init__.py\n'}
+[31.357393] (delto_3f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/local/lib/python3.10/dist-packages/delto_3f_driver/delto_3f_driver.py\n'}
+[31.364866] (delto_3f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/local/lib/python3.10/dist-packages/delto_3f_driver/requirements.txt\n'}
+[31.372422] (delto_3f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver//delto_3f_driver.xml\n'}
+[31.374061] (-) TimerEvent: {}
+[31.379949] (delto_3f_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver/delto_3f_driver.xml\n'}
+[31.380095] (delto_3f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/ament_index/resource_index/package_run_dependencies/delto_3f_driver\n'}
+[31.387861] (delto_3f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/ament_index/resource_index/parent_prefix_path/delto_3f_driver\n'}
+[31.395372] (delto_3f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver/environment/ament_prefix_path.sh\n'}
+[31.403396] (delto_3f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver/environment/ament_prefix_path.dsv\n'}
+[31.411042] (delto_3f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver/environment/path.sh\n'}
+[31.418548] (delto_3f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver/environment/path.dsv\n'}
+[31.426081] (delto_3f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver/local_setup.bash\n'}
+[31.433740] (delto_3f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver/local_setup.sh\n'}
+[31.441408] (delto_3f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver/local_setup.zsh\n'}
+[31.448986] (delto_3f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver/local_setup.dsv\n'}
+[31.456493] (delto_3f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver/package.dsv\n'}
+[31.463995] (delto_3f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/ament_index/resource_index/packages/delto_3f_driver\n'}
+[31.471547] (delto_3f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/ament_index/resource_index/hardware_interface__pluginlib__plugin/delto_3f_driver\n'}
+[31.474163] (-) TimerEvent: {}
+[31.479209] (delto_3f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver/cmake/delto_3f_driverConfig.cmake\n'}
+[31.486742] (delto_3f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver/cmake/delto_3f_driverConfig-version.cmake\n'}
+[31.494167] (delto_3f_driver) StdoutLine: {'line': b'-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver/package.xml\n'}
+[31.536733] (delto_3f_driver) StdoutLine: {'line': b"Listing '/home/nrel/hand_3g_ws/install/delto_3f_driver/local/lib/python3.10/dist-packages/delto_3f_driver'...\n"}
+[31.536863] (delto_3f_driver) StdoutLine: {'line': b"Compiling '/home/nrel/hand_3g_ws/install/delto_3f_driver/local/lib/python3.10/dist-packages/delto_3f_driver/__init__.py'...\n"}
+[31.536922] (delto_3f_driver) StdoutLine: {'line': b"Compiling '/home/nrel/hand_3g_ws/install/delto_3f_driver/local/lib/python3.10/dist-packages/delto_3f_driver/delto_3f_driver.py'...\n"}
+[31.542847] (delto_3f_driver) CommandEnded: {'returncode': 0}
+[31.555384] (delto_3f_driver) JobEnded: {'identifier': 'delto_3f_driver', 'rc': 0}
+[31.556165] (-) EventReactorShutdown: {}

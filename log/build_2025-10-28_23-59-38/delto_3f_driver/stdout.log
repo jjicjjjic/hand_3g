@@ -1,0 +1,61 @@
+[  0%] Built target ament_cmake_python_symlink_delto_3f_driver
+[ 28%] Built target delto_tcp
+[ 71%] Built target delto_3f_driver
+[100%] Built target delto_3f_external_driver_node
+running egg_info
+writing delto_3f_driver.egg-info/PKG-INFO
+writing dependency_links to delto_3f_driver.egg-info/dependency_links.txt
+writing top-level names to delto_3f_driver.egg-info/top_level.txt
+reading manifest file 'delto_3f_driver.egg-info/SOURCES.txt'
+writing manifest file 'delto_3f_driver.egg-info/SOURCES.txt'
+[100%] Built target ament_cmake_python_build_delto_3f_driver_egg
+-- Install configuration: ""
+-- Execute custom install script
+-- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/lib/libdelto_3f_driver.so
+-- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/lib/libdelto_tcp.so
+-- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/lib/delto_3f_driver/delto_3f_external_driver_node
+-- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/include//delto_3f_external_driver.hpp
+-- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/include//delto_external_TCP.hpp
+-- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/include//system_interface.hpp
+-- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver//launch/delto_3f_bringup.launch.py
+-- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver//launch/delto_3f_ros2_control.launch.py
+-- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver//controller/delto_3f_controller.yaml
+-- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver//urdf/delto_3f_driver.urdf
+-- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver//urdf/delto_3f_driver.xacro
+-- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver//cfg/delto_3f_driver.yaml
+-- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/lib//delto_utility/__init__.py
+-- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/lib//delto_utility/delto_3f_enum.py
+-- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/lib//delto_utility/delto_external_TCP.py
+-- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/lib//delto_utility/delto_modbus_TCP.py
+-- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/lib//delto_utility/gripper_publisher.py
+-- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/lib/delto_3f_driver//delto_3f_driver.py
+-- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/lib/delto_3f_driver//example_kdh.py
+-- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver/environment/pythonpath.sh
+-- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver/environment/pythonpath.dsv
+-- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/local/lib/python3.10/dist-packages/delto_3f_driver-0.0.1-py3.10.egg-info/PKG-INFO
+-- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/local/lib/python3.10/dist-packages/delto_3f_driver-0.0.1-py3.10.egg-info/SOURCES.txt
+-- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/local/lib/python3.10/dist-packages/delto_3f_driver-0.0.1-py3.10.egg-info/dependency_links.txt
+-- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/local/lib/python3.10/dist-packages/delto_3f_driver-0.0.1-py3.10.egg-info/top_level.txt
+-- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/local/lib/python3.10/dist-packages/delto_3f_driver/__init__.py
+-- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/local/lib/python3.10/dist-packages/delto_3f_driver/delto_3f_driver.py
+-- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/local/lib/python3.10/dist-packages/delto_3f_driver/example_kdh.py
+-- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/local/lib/python3.10/dist-packages/delto_3f_driver/requirements.txt
+-- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver//delto_3f_driver.xml
+-- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver/delto_3f_driver.xml
+-- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/ament_index/resource_index/package_run_dependencies/delto_3f_driver
+-- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/ament_index/resource_index/parent_prefix_path/delto_3f_driver
+-- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver/environment/path.sh
+-- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver/environment/path.dsv
+-- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver/local_setup.bash
+-- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver/local_setup.sh
+-- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver/local_setup.zsh
+-- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver/local_setup.dsv
+-- Symlinking: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver/package.dsv
+-- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/ament_index/resource_index/packages/delto_3f_driver
+-- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/ament_index/resource_index/hardware_interface__pluginlib__plugin/delto_3f_driver
+-- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver/cmake/delto_3f_driverConfig.cmake
+-- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver/cmake/delto_3f_driverConfig-version.cmake
+-- Up-to-date symlink: /home/nrel/hand_3g_ws/install/delto_3f_driver/share/delto_3f_driver/package.xml
+Listing '/home/nrel/hand_3g_ws/install/delto_3f_driver/local/lib/python3.10/dist-packages/delto_3f_driver'...

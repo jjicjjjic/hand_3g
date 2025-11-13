@@ -1,0 +1,48 @@
+running develop
+running egg_info
+creating delto_description.egg-info
+writing delto_description.egg-info/PKG-INFO
+writing dependency_links to delto_description.egg-info/dependency_links.txt
+writing entry points to delto_description.egg-info/entry_points.txt
+writing requirements to delto_description.egg-info/requires.txt
+writing top-level names to delto_description.egg-info/top_level.txt
+writing manifest file 'delto_description.egg-info/SOURCES.txt'
+reading manifest file 'delto_description.egg-info/SOURCES.txt'
+writing manifest file 'delto_description.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/nrel/hand_3g_ws/install/delto_description/lib/python3.10/site-packages/delto-description.egg-link (link to .)
+
+Installed /home/nrel/hand_3g_ws/build/delto_description
+running symlink_data
+creating /home/nrel/hand_3g_ws/install/delto_description/share/ament_index
+creating /home/nrel/hand_3g_ws/install/delto_description/share/ament_index/resource_index
+creating /home/nrel/hand_3g_ws/install/delto_description/share/ament_index/resource_index/packages
+symbolically linking /home/nrel/hand_3g_ws/build/delto_description/resource/delto_description -> /home/nrel/hand_3g_ws/install/delto_description/share/ament_index/resource_index/packages
+symbolically linking /home/nrel/hand_3g_ws/build/delto_description/package.xml -> /home/nrel/hand_3g_ws/install/delto_description/share/delto_description
+creating /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/launch
+symbolically linking /home/nrel/hand_3g_ws/build/delto_description/launch/dg3f_display.launch.py -> /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/launch
+symbolically linking /home/nrel/hand_3g_ws/build/delto_description/launch/dg2f_display.launch.py -> /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/launch
+creating /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/urdf
+symbolically linking /home/nrel/hand_3g_ws/build/delto_description/urdf/delto_gripper_3f.sdf -> /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/urdf
+symbolically linking /home/nrel/hand_3g_ws/build/delto_description/urdf/delto_gripper_2f_test.urdf -> /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/urdf
+symbolically linking /home/nrel/hand_3g_ws/build/delto_description/urdf/delto_gripper_2f.urdf -> /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/urdf
+symbolically linking /home/nrel/hand_3g_ws/build/delto_description/urdf/delto_gripper_3f.urdf -> /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/urdf
+creating /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/meshes
+creating /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/meshes/DG2F
+symbolically linking /home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_description/meshes/DG2F/delto_base_link.dae -> /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/meshes/DG2F
+symbolically linking /home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_description/meshes/DG2F/delto_base_link.stl -> /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/meshes/DG2F
+symbolically linking /home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_description/meshes/DG2F/TIP.stl -> /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/meshes/DG2F
+creating /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/meshes/DG3F
+symbolically linking /home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_description/meshes/DG3F/link_tip_high.stl -> /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/meshes/DG3F
+symbolically linking /home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_description/meshes/DG3F/link_02.stl -> /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/meshes/DG3F
+symbolically linking /home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_description/meshes/DG3F/link_03.stl -> /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/meshes/DG3F
+symbolically linking /home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_description/meshes/DG3F/delto_base_link.stl -> /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/meshes/DG3F
+symbolically linking /home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_description/meshes/DG3F/link_04.stl -> /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/meshes/DG3F
+symbolically linking /home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_description/meshes/DG3F/link_01.stl -> /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/meshes/DG3F
+creating /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/meshes/DG5F
+creating /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/config
+symbolically linking /home/nrel/hand_3g_ws/build/delto_description/config/dg2f_display.rviz -> /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/config
+symbolically linking /home/nrel/hand_3g_ws/build/delto_description/config/dg3f_bringup_display.rviz -> /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/config
+symbolically linking /home/nrel/hand_3g_ws/build/delto_description/config/dg3f_display.rviz -> /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/config
+symbolically linking /home/nrel/hand_3g_ws/build/delto_description/config/initial_positions.yaml -> /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/config
+creating /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/config/ur3

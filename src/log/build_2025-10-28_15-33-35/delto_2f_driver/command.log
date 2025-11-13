@@ -1,0 +1,2 @@
+Invoking command in '/home/nrel/hand_3g_ws/src/build/delto_2f_driver': CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake /home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_2f_driver -DCMAKE_INSTALL_PREFIX=/home/nrel/hand_3g_ws/src/install/delto_2f_driver
+Invoked command in '/home/nrel/hand_3g_ws/src/build/delto_2f_driver' returned '1': CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake /home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_2f_driver -DCMAKE_INSTALL_PREFIX=/home/nrel/hand_3g_ws/src/install/delto_2f_driver

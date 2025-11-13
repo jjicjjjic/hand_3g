@@ -1,0 +1,101 @@
+[01m[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/delto_external_TCP.cpp:[m[K In member function ‘[01m[KDeltoRecievedData DeltoTCP::Communication::get_data()[m[K’:
+[01m[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/delto_external_TCP.cpp:93:17:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kmotor_id[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+   93 |         uint8_t [01;35m[Kmotor_id[m[K = response[base]; // ID
+      |                 [01;35m[K^~~~~~~~[m[K
+[01m[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/delto_external_TCP.cpp:[m[K In member function ‘[01m[Kint16_t DeltoTCP::Communication::combine_msg(uint8_t, uint8_t)[m[K’:
+[01m[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/delto_external_TCP.cpp:161:18:[m[K [01;35m[Kwarning: [m[Kcomparison is always false due to limited range of data type [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wtype-limits-Wtype-limits]8;;[m[K]
+  161 |     if ([01;35m[Kcombined >= 0x8000[m[K)
+      |         [01;35m[K~~~~~~~~~^~~~~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/experimental/subscription_intra_process_base.hpp:27[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/experimental/ros_message_intra_process_buffer.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/experimental/intra_process_manager.hpp:31[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/publisher.hpp:35[m[K,
+                 from [01m[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/include/system_interface.hpp:11[m[K,
+                 from [01m[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/system_interface.cpp:1[m[K:
+[01m[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/system_interface.cpp:[m[K In member function ‘[01m[Kvirtual rclcpp_lifecycle::node_interfaces::LifecycleNodeInterface::CallbackReturn delto_3f_driver::SystemInterface::on_init(const hardware_interface::HardwareInfo&)[m[K’:
+[01m[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/system_interface.cpp:48:56:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%d[m[K’ expects argument of type ‘[01m[Kint[m[K’, but argument 5 has type ‘[01m[Kstd::vector<hardware_interface::InterfaceInfo>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+   48 |                 rclcpp::get_logger("SystemInterface"), [01;35m[K" '%d' needs a %s command interface."[m[K,
+      |                                                        [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+   49 |                 [32m[Kjoint.command_interfaces.size()[m[K, joint.command_interfaces[0].name.c_str());
+      |                 [32m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K         
+      |                                              [32m[K|[m[K
+      |                                              [32m[Kstd::vector<hardware_interface::InterfaceInfo>::size_type {aka long unsigned int}[m[K
+[01m[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/system_interface.cpp:48:60:[m[K [01;36m[Knote: [m[Kformat string is defined here
+   48 |                 rclcpp::get_logger("SystemInterface"), " '[01;36m[K%d[m[K' needs a %s command interface.",
+      |                                                           [01;36m[K~^[m[K
+      |                                                            [01;36m[K|[m[K
+      |                                                            [01;36m[Kint[m[K
+      |                                                           [32m[K%ld[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/experimental/subscription_intra_process_base.hpp:27[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/experimental/ros_message_intra_process_buffer.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/experimental/intra_process_manager.hpp:31[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/publisher.hpp:35[m[K,
+                 from [01m[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/include/system_interface.hpp:11[m[K,
+                 from [01m[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/system_interface.cpp:1[m[K:
+[01m[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/system_interface.cpp:62:13:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%s[m[K’ expects a matching ‘[01m[Kchar*[m[K’ argument [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+   62 |             [01;35m[K"Joint '%s' needs the following state interfaces in this order: %s, %s, %s."[m[K,
+      |             [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/system_interface.cpp:62:86:[m[K [01;36m[Knote: [m[Kformat string is defined here
+   62 |  '%s' needs the following state interfaces in this order: %s, %s, [01;36m[K%s[m[K.",
+      |                                                                   [01;36m[K~^[m[K
+      |                                                                    [01;36m[K|[m[K
+      |                                                                    [01;36m[Kchar*[m[K
+
+[01m[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/system_interface.cpp:[m[K In member function ‘[01m[Kvirtual rclcpp_lifecycle::node_interfaces::LifecycleNodeInterface::CallbackReturn delto_3f_driver::SystemInterface::on_deactivate(const rclcpp_lifecycle::State&)[m[K’:
+[01m[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/system_interface.cpp:75:116:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprevious_state[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   75 | temInterface::on_deactivate([01;35m[Kconst rclcpp_lifecycle::State & previous_state[m[K)
+      |                             [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~[m[K
+
+[01m[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/system_interface.cpp:[m[K In member function ‘[01m[Kvirtual delto_3f_driver::SystemInterface::return_type delto_3f_driver::SystemInterface::read(const rclcpp::Time&, const rclcpp::Duration&)[m[K’:
+[01m[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/system_interface.cpp:145:24:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktime[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  145 |   [01;35m[Kconst rclcpp::Time & time[m[K, const rclcpp::Duration & period)
+      |   [01;35m[K~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+[01m[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/delto_3f_external_driver.cpp:[m[K In lambda function:
+[01m[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/delto_3f_external_driver.cpp:41:130:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kmsg[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   41 |     grasp_sub = this->create_subscription<std_msgs::msg::Int32>("gripper/cmd", qos, [this]([01;35m[Kconst std_msgs::msg::Int32::SharedPtr msg[m[K) { /* Callback implementation */ });
+      |                                                                                            [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+[01m[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/delto_3f_external_driver.cpp:[m[K In member function ‘[01m[Krclcpp_action::GoalResponse DeltoExternalDriver::handle_goal(const GoalUUID&, std::shared_ptr<const control_msgs::action::FollowJointTrajectory_Goal_<std::allocator<void> > >)[m[K’:
+[01m[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/delto_3f_external_driver.cpp:77:36:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kuuid[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   77 |     [01;35m[Kconst rclcpp_action::GoalUUID &uuid[m[K,
+      |     [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+[01m[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/delto_3f_external_driver.cpp:78:56:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kgoal[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   78 |     [01;35m[Kstd::shared_ptr<const FollowJointTrajectory::Goal> goal[m[K)
+      |     [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+[01m[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/delto_3f_external_driver.cpp:[m[K In member function ‘[01m[Krclcpp_action::CancelResponse DeltoExternalDriver::handle_cancel(std::shared_ptr<rclcpp_action::ServerGoalHandle<control_msgs::action::FollowJointTrajectory> >)[m[K’:
+[01m[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/delto_3f_external_driver.cpp:85:60:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kgoal_handle[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   85 |     [01;35m[Kconst std::shared_ptr<GoalHandleFollowJointTrajectory> goal_handle[m[K)
+      |     [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~[m[K
+[01m[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/delto_3f_external_driver.cpp:[m[K In member function ‘[01m[Kvoid DeltoExternalDriver::execute_callback(std::shared_ptr<rclcpp_action::ServerGoalHandle<control_msgs::action::FollowJointTrajectory> >)[m[K’:
+[01m[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/delto_3f_external_driver.cpp:137:19:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<std::vector<double, std::allocator<double> > >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  137 |         if ([01;35m[Kindex < trajecotry_joint_list.size()[m[K)
+      |             [01;35m[K~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/delto_3f_external_driver.cpp:[m[K In member function ‘[01m[Kvoid DeltoExternalDriver::execute_callback_test(std::shared_ptr<rclcpp_action::ServerGoalHandle<control_msgs::action::FollowJointTrajectory> >)[m[K’:
+[01m[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/delto_3f_external_driver.cpp:195:19:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<trajectory_msgs::msg::JointTrajectoryPoint_<std::allocator<void> >, std::allocator<trajectory_msgs::msg::JointTrajectoryPoint_<std::allocator<void> > > >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  195 |         if ([01;35m[Kindex < goal->trajectory.points.size()[m[K)
+      |             [01;35m[K~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/delto_3f_external_driver.cpp:[m[K In lambda function:
+[01m[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/delto_3f_external_driver.cpp:41:130:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kmsg[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   41 | per/cmd", qos, [this]([01;35m[Kconst std_msgs::msg::Int32::SharedPtr msg[m[K) { /* Callback implementation */ });
+      |                       [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+
+[01m[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/delto_3f_external_driver.cpp:[m[K In member function ‘[01m[Krclcpp_action::GoalResponse DeltoExternalDriver::handle_goal(const GoalUUID&, std::shared_ptr<const control_msgs::action::FollowJointTrajectory_Goal_<std::allocator<void> > >)[m[K’:
+[01m[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/delto_3f_external_driver.cpp:77:36:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kuuid[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   77 |     [01;35m[Kconst rclcpp_action::GoalUUID &uuid[m[K,
+      |     [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+[01m[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/delto_3f_external_driver.cpp:78:56:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kgoal[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   78 |     [01;35m[Kstd::shared_ptr<const FollowJointTrajectory::Goal> goal[m[K)
+      |     [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+[01m[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/delto_3f_external_driver.cpp:[m[K In member function ‘[01m[Krclcpp_action::CancelResponse DeltoExternalDriver::handle_cancel(std::shared_ptr<rclcpp_action::ServerGoalHandle<control_msgs::action::FollowJointTrajectory> >)[m[K’:
+[01m[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/delto_3f_external_driver.cpp:85:60:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kgoal_handle[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   85 |     [01;35m[Kconst std::shared_ptr<GoalHandleFollowJointTrajectory> goal_handle[m[K)
+      |     [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~[m[K
+[01m[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/delto_3f_external_driver.cpp:[m[K In member function ‘[01m[Kvoid DeltoExternalDriver::execute_callback(std::shared_ptr<rclcpp_action::ServerGoalHandle<control_msgs::action::FollowJointTrajectory> >)[m[K’:
+[01m[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/delto_3f_external_driver.cpp:137:19:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<std::vector<double, std::allocator<double> > >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  137 |         if ([01;35m[Kindex < trajecotry_joint_list.size()[m[K)
+      |             [01;35m[K~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/delto_3f_external_driver.cpp:[m[K In member function ‘[01m[Kvoid DeltoExternalDriver::execute_callback_test(std::shared_ptr<rclcpp_action::ServerGoalHandle<control_msgs::action::FollowJointTrajectory> >)[m[K’:
+[01m[K/home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_3f_driver/src/delto_3f_external_driver.cpp:195:19:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<trajectory_msgs::msg::JointTrajectoryPoint_<std::allocator<void> >, std::allocator<trajectory_msgs::msg::JointTrajectoryPoint_<std::allocator<void> > > >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  195 |         if ([01;35m[Kindex < goal->trajectory.points.size()[m[K)
+      |             [01;35m[K~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K

@@ -1,0 +1,50 @@
+[0.600s] Invoking command in '/home/nrel/hand_3g_ws/build/delto_description': PYTHONPATH=/home/nrel/hand_3g_ws/build/delto_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/nrel/hand_3g_ws/install/delto_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/nrel/hand_3g_ws/build/delto_description/build --no-deps symlink_data
+[0.846s] running develop
+[1.007s] running egg_info
+[1.007s] creating delto_description.egg-info
+[1.007s] writing delto_description.egg-info/PKG-INFO
+[1.007s] writing dependency_links to delto_description.egg-info/dependency_links.txt
+[1.007s] writing entry points to delto_description.egg-info/entry_points.txt
+[1.007s] writing requirements to delto_description.egg-info/requires.txt
+[1.007s] writing top-level names to delto_description.egg-info/top_level.txt
+[1.007s] writing manifest file 'delto_description.egg-info/SOURCES.txt'
+[1.009s] reading manifest file 'delto_description.egg-info/SOURCES.txt'
+[1.010s] writing manifest file 'delto_description.egg-info/SOURCES.txt'
+[1.011s] running build_ext
+[1.011s] Creating /home/nrel/hand_3g_ws/install/delto_description/lib/python3.10/site-packages/delto-description.egg-link (link to .)
+[1.011s] 
+[1.012s] Installed /home/nrel/hand_3g_ws/build/delto_description
+[1.012s] running symlink_data
+[1.012s] creating /home/nrel/hand_3g_ws/install/delto_description/share/ament_index
+[1.012s] creating /home/nrel/hand_3g_ws/install/delto_description/share/ament_index/resource_index
+[1.012s] creating /home/nrel/hand_3g_ws/install/delto_description/share/ament_index/resource_index/packages
+[1.012s] symbolically linking /home/nrel/hand_3g_ws/build/delto_description/resource/delto_description -> /home/nrel/hand_3g_ws/install/delto_description/share/ament_index/resource_index/packages
+[1.012s] symbolically linking /home/nrel/hand_3g_ws/build/delto_description/package.xml -> /home/nrel/hand_3g_ws/install/delto_description/share/delto_description
+[1.012s] creating /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/launch
+[1.012s] symbolically linking /home/nrel/hand_3g_ws/build/delto_description/launch/dg3f_display.launch.py -> /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/launch
+[1.012s] symbolically linking /home/nrel/hand_3g_ws/build/delto_description/launch/dg2f_display.launch.py -> /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/launch
+[1.012s] creating /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/urdf
+[1.012s] symbolically linking /home/nrel/hand_3g_ws/build/delto_description/urdf/delto_gripper_3f.sdf -> /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/urdf
+[1.012s] symbolically linking /home/nrel/hand_3g_ws/build/delto_description/urdf/delto_gripper_2f_test.urdf -> /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/urdf
+[1.012s] symbolically linking /home/nrel/hand_3g_ws/build/delto_description/urdf/delto_gripper_2f.urdf -> /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/urdf
+[1.013s] symbolically linking /home/nrel/hand_3g_ws/build/delto_description/urdf/delto_gripper_3f.urdf -> /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/urdf
+[1.013s] creating /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/meshes
+[1.013s] creating /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/meshes/DG2F
+[1.013s] symbolically linking /home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_description/meshes/DG2F/delto_base_link.dae -> /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/meshes/DG2F
+[1.013s] symbolically linking /home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_description/meshes/DG2F/delto_base_link.stl -> /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/meshes/DG2F
+[1.013s] symbolically linking /home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_description/meshes/DG2F/TIP.stl -> /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/meshes/DG2F
+[1.013s] creating /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/meshes/DG3F
+[1.013s] symbolically linking /home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_description/meshes/DG3F/link_tip_high.stl -> /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/meshes/DG3F
+[1.013s] symbolically linking /home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_description/meshes/DG3F/link_02.stl -> /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/meshes/DG3F
+[1.013s] symbolically linking /home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_description/meshes/DG3F/link_03.stl -> /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/meshes/DG3F
+[1.013s] symbolically linking /home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_description/meshes/DG3F/delto_base_link.stl -> /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/meshes/DG3F
+[1.013s] symbolically linking /home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_description/meshes/DG3F/link_04.stl -> /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/meshes/DG3F
+[1.013s] symbolically linking /home/nrel/hand_3g_ws/src/DELTO_ROS2/delto_description/meshes/DG3F/link_01.stl -> /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/meshes/DG3F
+[1.013s] creating /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/meshes/DG5F
+[1.013s] creating /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/config
+[1.013s] symbolically linking /home/nrel/hand_3g_ws/build/delto_description/config/dg2f_display.rviz -> /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/config
+[1.013s] symbolically linking /home/nrel/hand_3g_ws/build/delto_description/config/dg3f_bringup_display.rviz -> /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/config
+[1.014s] symbolically linking /home/nrel/hand_3g_ws/build/delto_description/config/dg3f_display.rviz -> /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/config
+[1.014s] symbolically linking /home/nrel/hand_3g_ws/build/delto_description/config/initial_positions.yaml -> /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/config
+[1.014s] creating /home/nrel/hand_3g_ws/install/delto_description/share/delto_description/config/ur3
+[1.040s] Invoked command in '/home/nrel/hand_3g_ws/build/delto_description' returned '0': PYTHONPATH=/home/nrel/hand_3g_ws/build/delto_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/nrel/hand_3g_ws/install/delto_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/nrel/hand_3g_ws/build/delto_description/build --no-deps symlink_data

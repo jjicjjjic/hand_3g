@@ -1,0 +1,4 @@
+source;share/delto_2f_driver/local_setup.bash
+source;share/delto_2f_driver/local_setup.dsv
+source;share/delto_2f_driver/local_setup.sh
+source;share/delto_2f_driver/local_setup.zsh

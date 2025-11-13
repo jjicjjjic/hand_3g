@@ -1,0 +1,15 @@
+[0.625s] Invoking command in '/home/nrel/hand_3g_ws/build/delto_description': PYTHONPATH=/home/nrel/hand_3g_ws/build/delto_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/nrel/hand_3g_ws/install/delto_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/nrel/hand_3g_ws/build/delto_description/build --no-deps symlink_data
+[0.880s] running develop
+[1.049s] running egg_info
+[1.049s] writing delto_description.egg-info/PKG-INFO
+[1.049s] writing dependency_links to delto_description.egg-info/dependency_links.txt
+[1.049s] writing entry points to delto_description.egg-info/entry_points.txt
+[1.049s] writing requirements to delto_description.egg-info/requires.txt
+[1.049s] writing top-level names to delto_description.egg-info/top_level.txt
+[1.051s] reading manifest file 'delto_description.egg-info/SOURCES.txt'
+[1.052s] writing manifest file 'delto_description.egg-info/SOURCES.txt'
+[1.053s] running build_ext
+[1.053s] Creating /home/nrel/hand_3g_ws/install/delto_description/lib/python3.10/site-packages/delto-description.egg-link (link to .)
+[1.054s] 
+[1.054s] Installed /home/nrel/hand_3g_ws/build/delto_description
+[1.054s] running symlink_data
